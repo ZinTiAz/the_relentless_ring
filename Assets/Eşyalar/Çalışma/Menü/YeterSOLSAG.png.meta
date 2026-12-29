@@ -1,0 +1,1979 @@
+fileFormatVersion: 2
+guid: d68c96c15147c804f9e75d7b7742987b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4749012677689408396
+    second: YeterSOLSAG_0
+  - first:
+      213: 2577000587485574553
+    second: YeterSOLSAG_1
+  - first:
+      213: 7493967085654822007
+    second: YeterSOLSAG_2
+  - first:
+      213: -901918376644537518
+    second: YeterSOLSAG_3
+  - first:
+      213: 6632120627597360729
+    second: YeterSOLSAG_4
+  - first:
+      213: 7832134352237500129
+    second: YeterSOLSAG_5
+  - first:
+      213: -110048868326717320
+    second: YeterSOLSAG_6
+  - first:
+      213: 3965156042878185801
+    second: YeterSOLSAG_7
+  - first:
+      213: 473021082983018812
+    second: YeterSOLSAG_8
+  - first:
+      213: 3166576042424726670
+    second: YeterSOLSAG_9
+  - first:
+      213: -5277353169761409070
+    second: YeterSOLSAG_10
+  - first:
+      213: 8685565049780185745
+    second: YeterSOLSAG_11
+  - first:
+      213: 8557388115629678682
+    second: YeterSOLSAG_12
+  - first:
+      213: -1116926405626819931
+    second: YeterSOLSAG_13
+  - first:
+      213: 8136638263738709835
+    second: YeterSOLSAG_14
+  - first:
+      213: -7657235570419848102
+    second: YeterSOLSAG_15
+  - first:
+      213: -6317412681388823697
+    second: YeterSOLSAG_16
+  - first:
+      213: 4324713833582122880
+    second: YeterSOLSAG_17
+  - first:
+      213: -2269596840663389928
+    second: YeterSOLSAG_18
+  - first:
+      213: 4784646552414238291
+    second: YeterSOLSAG_19
+  - first:
+      213: -4065157888668991720
+    second: YeterSOLSAG_20
+  - first:
+      213: 8326976298157335606
+    second: YeterSOLSAG_21
+  - first:
+      213: -6947116334435026085
+    second: YeterSOLSAG_22
+  - first:
+      213: 8120130433630096091
+    second: YeterSOLSAG_23
+  - first:
+      213: -6174086824872988245
+    second: YeterSOLSAG_24
+  - first:
+      213: -2641646392870895664
+    second: YeterSOLSAG_25
+  - first:
+      213: 4035514692783466230
+    second: YeterSOLSAG_26
+  - first:
+      213: -4651820548147062712
+    second: YeterSOLSAG_27
+  - first:
+      213: -3702057228202337755
+    second: YeterSOLSAG_28
+  - first:
+      213: 9188215492085129807
+    second: YeterSOLSAG_29
+  - first:
+      213: -1774978642727256637
+    second: YeterSOLSAG_30
+  - first:
+      213: 7407122437061219370
+    second: YeterSOLSAG_31
+  - first:
+      213: -8767645358240908948
+    second: YeterSOLSAG_32
+  - first:
+      213: 3377447370773043909
+    second: YeterSOLSAG_33
+  - first:
+      213: 3164815873321893851
+    second: YeterSOLSAG_34
+  - first:
+      213: 8159118681358066455
+    second: YeterSOLSAG_35
+  - first:
+      213: 6293854687193487359
+    second: YeterSOLSAG_36
+  - first:
+      213: 3574712627093750266
+    second: YeterSOLSAG_37
+  - first:
+      213: 7412520755487853940
+    second: YeterSOLSAG_38
+  - first:
+      213: 5645034010895894724
+    second: YeterSOLSAG_39
+  - first:
+      213: 5986868953236783633
+    second: YeterSOLSAG_40
+  - first:
+      213: -6649895440652706810
+    second: YeterSOLSAG_41
+  - first:
+      213: -1445070837503194575
+    second: YeterSOLSAG_42
+  - first:
+      213: -3734135829678796521
+    second: YeterSOLSAG_43
+  - first:
+      213: -5407827380482601982
+    second: YeterSOLSAG_44
+  - first:
+      213: 8144165826843779666
+    second: YeterSOLSAG_45
+  - first:
+      213: -3427823186233226088
+    second: YeterSOLSAG_46
+  - first:
+      213: -2632973662166082179
+    second: YeterSOLSAG_47
+  - first:
+      213: -3987544274367336245
+    second: YeterSOLSAG_48
+  - first:
+      213: 4907236537470967498
+    second: YeterSOLSAG_49
+  - first:
+      213: -2467801810157486220
+    second: YeterSOLSAG_50
+  - first:
+      213: 1552326567860933023
+    second: YeterSOLSAG_51
+  - first:
+      213: 4447953180016236699
+    second: YeterSOLSAG_52
+  - first:
+      213: -2287139989007509427
+    second: YeterSOLSAG_53
+  - first:
+      213: 3712783701388155614
+    second: YeterSOLSAG_54
+  - first:
+      213: 869741708744190834
+    second: YeterSOLSAG_55
+  - first:
+      213: 716192296723365516
+    second: YeterSOLSAG_56
+  - first:
+      213: -4428677178981682325
+    second: YeterSOLSAG_57
+  - first:
+      213: -5015851194019429289
+    second: YeterSOLSAG_58
+  - first:
+      213: 8104346133395255505
+    second: YeterSOLSAG_59
+  - first:
+      213: 3306739443424015847
+    second: YeterSOLSAG_60
+  - first:
+      213: -9059681120768060487
+    second: YeterSOLSAG_61
+  - first:
+      213: -7755395931984648435
+    second: YeterSOLSAG_62
+  - first:
+      213: -2954914586685811645
+    second: YeterSOLSAG_63
+  - first:
+      213: 256241799471511230
+    second: YeterSOLSAG_64
+  - first:
+      213: 6165110039631417035
+    second: YeterSOLSAG_65
+  - first:
+      213: 5459994121251951444
+    second: YeterSOLSAG_66
+  - first:
+      213: -4129730218967932806
+    second: YeterSOLSAG_67
+  - first:
+      213: 5335378232177813201
+    second: YeterSOLSAG_68
+  - first:
+      213: -4553947304409059181
+    second: YeterSOLSAG_69
+  - first:
+      213: 7651289650020445257
+    second: YeterSOLSAG_70
+  - first:
+      213: -4912197108654438582
+    second: YeterSOLSAG_71
+  - first:
+      213: -2219629140439850087
+    second: YeterSOLSAG_72
+  - first:
+      213: -350733109530607742
+    second: YeterSOLSAG_73
+  - first:
+      213: -1766906943798375838
+    second: YeterSOLSAG_74
+  - first:
+      213: -7311102240173494991
+    second: YeterSOLSAG_75
+  - first:
+      213: -6637312655177064864
+    second: YeterSOLSAG_76
+  - first:
+      213: 7079390839910066000
+    second: YeterSOLSAG_77
+  - first:
+      213: 484997938508928413
+    second: YeterSOLSAG_78
+  - first:
+      213: -8236610440788933532
+    second: YeterSOLSAG_79
+  - first:
+      213: 4513125704067484021
+    second: YeterSOLSAG_80
+  - first:
+      213: 8879571738233420210
+    second: YeterSOLSAG_81
+  - first:
+      213: -1258279909476816289
+    second: YeterSOLSAG_82
+  - first:
+      213: 3703097995010245203
+    second: YeterSOLSAG_83
+  - first:
+      213: -9070130361886520461
+    second: YeterSOLSAG_84
+  - first:
+      213: -627834786968195163
+    second: YeterSOLSAG_85
+  - first:
+      213: -8884963796527554406
+    second: YeterSOLSAG_86
+  - first:
+      213: -7288047329465963142
+    second: YeterSOLSAG_87
+  - first:
+      213: 822239718402549709
+    second: YeterSOLSAG_88
+  - first:
+      213: 8591596396485430026
+    second: YeterSOLSAG_89
+  - first:
+      213: 5378881391941853575
+    second: YeterSOLSAG_90
+  - first:
+      213: 8323347099725695950
+    second: YeterSOLSAG_91
+  - first:
+      213: 1509443190695782836
+    second: YeterSOLSAG_92
+  - first:
+      213: 5019942209952908731
+    second: YeterSOLSAG_93
+  - first:
+      213: 4193466628323309060
+    second: YeterSOLSAG_94
+  - first:
+      213: 8591668396942676893
+    second: YeterSOLSAG_95
+  - first:
+      213: 1325717650496634232
+    second: YeterSOLSAG_96
+  - first:
+      213: -3447185538291970273
+    second: YeterSOLSAG_97
+  - first:
+      213: -2030855085230745734
+    second: YeterSOLSAG_98
+  - first:
+      213: -6074155323230043779
+    second: YeterSOLSAG_99
+  - first:
+      213: 6812934578464049779
+    second: YeterSOLSAG_100
+  - first:
+      213: 5147789995070711776
+    second: YeterSOLSAG_101
+  - first:
+      213: -6046137470200808110
+    second: YeterSOLSAG_102
+  - first:
+      213: -7238872986343569574
+    second: YeterSOLSAG_103
+  - first:
+      213: 8778274953244464080
+    second: YeterSOLSAG_104
+  - first:
+      213: -8764598301232461044
+    second: YeterSOLSAG_105
+  - first:
+      213: 3176315659692570335
+    second: YeterSOLSAG_106
+  - first:
+      213: 6586318836922413769
+    second: YeterSOLSAG_107
+  - first:
+      213: -1514693292848158302
+    second: YeterSOLSAG_108
+  - first:
+      213: 9040111682596842040
+    second: YeterSOLSAG_109
+  - first:
+      213: 2705584375725698249
+    second: YeterSOLSAG_110
+  - first:
+      213: -5197330197829160106
+    second: YeterSOLSAG_111
+  - first:
+      213: 8995697368504244267
+    second: YeterSOLSAG_112
+  - first:
+      213: -5065151298187838533
+    second: YeterSOLSAG_113
+  - first:
+      213: -8472619016302216887
+    second: YeterSOLSAG_114
+  - first:
+      213: -4780924438431151996
+    second: YeterSOLSAG_115
+  - first:
+      213: -9209167465716318411
+    second: YeterSOLSAG_116
+  - first:
+      213: 3761175240853202669
+    second: YeterSOLSAG_117
+  - first:
+      213: -1841938446328965181
+    second: YeterSOLSAG_118
+  - first:
+      213: 4320423710681062524
+    second: YeterSOLSAG_119
+  - first:
+      213: 6755174652061112923
+    second: YeterSOLSAG_120
+  - first:
+      213: -7434272518607015393
+    second: YeterSOLSAG_121
+  - first:
+      213: -3065843119222598993
+    second: YeterSOLSAG_122
+  - first:
+      213: 3495558048446835258
+    second: YeterSOLSAG_123
+  - first:
+      213: -7485079541305046527
+    second: YeterSOLSAG_124
+  - first:
+      213: -6301437983529029267
+    second: YeterSOLSAG_125
+  - first:
+      213: 8832750432878155970
+    second: YeterSOLSAG_126
+  - first:
+      213: -917162127308723833
+    second: YeterSOLSAG_127
+  - first:
+      213: -7629396275158225807
+    second: YeterSOLSAG_128
+  - first:
+      213: -8989347698595535534
+    second: YeterSOLSAG_129
+  - first:
+      213: -1429064189072187785
+    second: YeterSOLSAG_130
+  - first:
+      213: -5363137772449063346
+    second: YeterSOLSAG_131
+  - first:
+      213: 7010219426781494264
+    second: YeterSOLSAG_132
+  - first:
+      213: -5107689137499924160
+    second: YeterSOLSAG_133
+  - first:
+      213: 1580844516980694839
+    second: YeterSOLSAG_134
+  - first:
+      213: -3894612410602816567
+    second: YeterSOLSAG_135
+  - first:
+      213: -1105344363084821026
+    second: YeterSOLSAG_136
+  - first:
+      213: 5931109354237067983
+    second: YeterSOLSAG_137
+  - first:
+      213: 2416055742167842013
+    second: YeterSOLSAG_138
+  - first:
+      213: 3743277217457770378
+    second: YeterSOLSAG_139
+  - first:
+      213: -415334020533138521
+    second: YeterSOLSAG_140
+  - first:
+      213: -8953526498858331197
+    second: YeterSOLSAG_141
+  - first:
+      213: 1258256794062972722
+    second: YeterSOLSAG_142
+  - first:
+      213: -8463327391182664698
+    second: YeterSOLSAG_143
+  - first:
+      213: 6917337384931132548
+    second: YeterSOLSAG_144
+  - first:
+      213: -5519079027343366928
+    second: YeterSOLSAG_145
+  - first:
+      213: 1798330648797183574
+    second: YeterSOLSAG_146
+  - first:
+      213: -4670238991824961889
+    second: YeterSOLSAG_147
+  - first:
+      213: 1606387367295286455
+    second: YeterSOLSAG_148
+  - first:
+      213: 4912630697529838295
+    second: YeterSOLSAG_149
+  - first:
+      213: 1562767470898819605
+    second: YeterSOLSAG_150
+  - first:
+      213: -5314411866387098560
+    second: YeterSOLSAG_151
+  - first:
+      213: -8599059858866132047
+    second: YeterSOLSAG_152
+  - first:
+      213: 1620401154974439599
+    second: YeterSOLSAG_153
+  - first:
+      213: -6395534151593303077
+    second: YeterSOLSAG_154
+  - first:
+      213: -590545795238186755
+    second: YeterSOLSAG_155
+  - first:
+      213: -4460956949844742639
+    second: YeterSOLSAG_156
+  - first:
+      213: -2229631282847214130
+    second: YeterSOLSAG_157
+  - first:
+      213: -3423935674538547887
+    second: YeterSOLSAG_158
+  - first:
+      213: -2211002480297882764
+    second: YeterSOLSAG_159
+  - first:
+      213: 1465516405168024570
+    second: YeterSOLSAG_160
+  - first:
+      213: 1072209311760309493
+    second: YeterSOLSAG_161
+  - first:
+      213: -4305213986198984383
+    second: YeterSOLSAG_162
+  - first:
+      213: 1069157997334026948
+    second: YeterSOLSAG_163
+  - first:
+      213: -9220778138838190149
+    second: YeterSOLSAG_164
+  - first:
+      213: -5695896473318027073
+    second: YeterSOLSAG_165
+  - first:
+      213: -4497563588259693489
+    second: YeterSOLSAG_166
+  - first:
+      213: 3381672041187203052
+    second: YeterSOLSAG_167
+  - first:
+      213: 7386188517173451354
+    second: YeterSOLSAG_168
+  - first:
+      213: -1381350445398650776
+    second: YeterSOLSAG_169
+  - first:
+      213: 935744008354850071
+    second: YeterSOLSAG_170
+  - first:
+      213: 2023136667404739555
+    second: YeterSOLSAG_171
+  - first:
+      213: 6329206991420398285
+    second: YeterSOLSAG_172
+  - first:
+      213: 1023388917423714519
+    second: YeterSOLSAG_173
+  - first:
+      213: -5516515139578560513
+    second: YeterSOLSAG_174
+  - first:
+      213: -834095654068709108
+    second: YeterSOLSAG_175
+  - first:
+      213: -4517320711476385387
+    second: YeterSOLSAG_176
+  - first:
+      213: 1951909226224635154
+    second: YeterSOLSAG_177
+  - first:
+      213: -6630129274811704239
+    second: YeterSOLSAG_178
+  - first:
+      213: 7536993932008003827
+    second: YeterSOLSAG_179
+  - first:
+      213: -2693999240761494833
+    second: YeterSOLSAG_180
+  - first:
+      213: 7546827467606371240
+    second: YeterSOLSAG_181
+  - first:
+      213: -3882036168081399073
+    second: YeterSOLSAG_182
+  - first:
+      213: -361165604915389210
+    second: YeterSOLSAG_183
+  - first:
+      213: 2069225928339997602
+    second: YeterSOLSAG_184
+  - first:
+      213: 1363667025471989477
+    second: YeterSOLSAG_185
+  - first:
+      213: 2091529600581428370
+    second: YeterSOLSAG_186
+  - first:
+      213: -8446329795637124620
+    second: YeterSOLSAG_187
+  - first:
+      213: 5525381426486921886
+    second: YeterSOLSAG_188
+  - first:
+      213: -4507396283664299015
+    second: YeterSOLSAG_189
+  - first:
+      213: -4600449918377231651
+    second: YeterSOLSAG_190
+  - first:
+      213: -1008907457434550508
+    second: YeterSOLSAG_191
+  - first:
+      213: -5631487155281921301
+    second: YeterSOLSAG_192
+  - first:
+      213: 2025146520801138581
+    second: YeterSOLSAG_193
+  - first:
+      213: -5323163678751577837
+    second: YeterSOLSAG_194
+  - first:
+      213: -1483462115215936765
+    second: YeterSOLSAG_195
+  - first:
+      213: 4723175232614862030
+    second: YeterSOLSAG_196
+  - first:
+      213: 9221802799480245635
+    second: YeterSOLSAG_197
+  - first:
+      213: 63672775591725743
+    second: YeterSOLSAG_198
+  - first:
+      213: 5285370085580444611
+    second: YeterSOLSAG_199
+  - first:
+      213: 4739332492457337183
+    second: YeterSOLSAG_200
+  - first:
+      213: 3756826292638732981
+    second: YeterSOLSAG_201
+  - first:
+      213: -6594594472079489298
+    second: YeterSOLSAG_202
+  - first:
+      213: -7676816833012037849
+    second: YeterSOLSAG_203
+  - first:
+      213: -3774476919276395395
+    second: YeterSOLSAG_204
+  - first:
+      213: 3798877516367510552
+    second: YeterSOLSAG_205
+  - first:
+      213: 8274989250636941563
+    second: YeterSOLSAG_206
+  - first:
+      213: 566384841112871159
+    second: YeterSOLSAG_207
+  - first:
+      213: 4235927015312244228
+    second: YeterSOLSAG_208
+  - first:
+      213: 1789111042258886450
+    second: YeterSOLSAG_209
+  - first:
+      213: 1325009461072564076
+    second: YeterSOLSAG_210
+  - first:
+      213: 8213220540244771736
+    second: YeterSOLSAG_211
+  - first:
+      213: -7502326356480853266
+    second: YeterSOLSAG_212
+  - first:
+      213: -8818932354571741245
+    second: YeterSOLSAG_213
+  - first:
+      213: 5827158826508741314
+    second: YeterSOLSAG_214
+  - first:
+      213: -599803645975242239
+    second: YeterSOLSAG_215
+  - first:
+      213: 4947814985186858870
+    second: YeterSOLSAG_216
+  - first:
+      213: 5692377864496991150
+    second: YeterSOLSAG_217
+  - first:
+      213: 7781399820111466179
+    second: YeterSOLSAG_218
+  - first:
+      213: 4204463448838244219
+    second: YeterSOLSAG_219
+  - first:
+      213: -3397393100500629188
+    second: YeterSOLSAG_220
+  - first:
+      213: 9109405770282521445
+    second: YeterSOLSAG_221
+  - first:
+      213: -304744581864179980
+    second: YeterSOLSAG_222
+  - first:
+      213: -2376511891037992128
+    second: YeterSOLSAG_223
+  - first:
+      213: 8033933043653066824
+    second: YeterSOLSAG_224
+  - first:
+      213: 1510714931684787807
+    second: YeterSOLSAG_225
+  - first:
+      213: -7586582574620836405
+    second: YeterSOLSAG_226
+  - first:
+      213: -2051915040751930361
+    second: YeterSOLSAG_227
+  - first:
+      213: -1978978269617047197
+    second: YeterSOLSAG_228
+  - first:
+      213: -2049028429145700447
+    second: YeterSOLSAG_229
+  - first:
+      213: -8527221422090866963
+    second: YeterSOLSAG_230
+  - first:
+      213: -6341337834883466693
+    second: YeterSOLSAG_231
+  - first:
+      213: 4847195692629102289
+    second: YeterSOLSAG_232
+  - first:
+      213: 1558979579106113700
+    second: YeterSOLSAG_233
+  - first:
+      213: 1780268151978504875
+    second: YeterSOLSAG_234
+  - first:
+      213: 5218322837622612515
+    second: YeterSOLSAG_235
+  - first:
+      213: -3898233613046405124
+    second: YeterSOLSAG_236
+  - first:
+      213: -4436756037072080328
+    second: YeterSOLSAG_237
+  - first:
+      213: -8112059939623919649
+    second: YeterSOLSAG_238
+  - first:
+      213: 2153778369386653471
+    second: YeterSOLSAG_239
+  - first:
+      213: -1446192124875942434
+    second: YeterSOLSAG_240
+  - first:
+      213: -2664803232586395203
+    second: YeterSOLSAG_241
+  - first:
+      213: 8467722901515236530
+    second: YeterSOLSAG_242
+  - first:
+      213: 1605816065026362709
+    second: YeterSOLSAG_243
+  - first:
+      213: -7673883743478298527
+    second: YeterSOLSAG_244
+  - first:
+      213: -1295310472648677549
+    second: YeterSOLSAG_245
+  - first:
+      213: 5918287843194932086
+    second: YeterSOLSAG_246
+  - first:
+      213: 6390940577042763846
+    second: YeterSOLSAG_247
+  - first:
+      213: -3671797607016628019
+    second: YeterSOLSAG_248
+  - first:
+      213: 7480074504917484344
+    second: YeterSOLSAG_249
+  - first:
+      213: 8120460403280996991
+    second: YeterSOLSAG_250
+  - first:
+      213: 3150434505201252861
+    second: YeterSOLSAG_251
+  - first:
+      213: 1862904365954886207
+    second: YeterSOLSAG_252
+  - first:
+      213: -6525319286497912394
+    second: YeterSOLSAG_253
+  - first:
+      213: 7681035912572831963
+    second: YeterSOLSAG_254
+  - first:
+      213: 8427605580005091858
+    second: YeterSOLSAG_255
+  - first:
+      213: 1277130190251984820
+    second: YeterSOLSAG_256
+  - first:
+      213: 3205223165965057606
+    second: YeterSOLSAG_257
+  - first:
+      213: 1373574212807273137
+    second: YeterSOLSAG_258
+  - first:
+      213: -8838648680920777682
+    second: YeterSOLSAG_259
+  - first:
+      213: -4987908301401109248
+    second: YeterSOLSAG_260
+  - first:
+      213: -3545604936127777767
+    second: YeterSOLSAG_261
+  - first:
+      213: 7634011764527579606
+    second: YeterSOLSAG_262
+  - first:
+      213: -5487059310922569747
+    second: YeterSOLSAG_263
+  - first:
+      213: -83393769077684341
+    second: YeterSOLSAG_264
+  - first:
+      213: 8094786280318727435
+    second: YeterSOLSAG_265
+  - first:
+      213: 9212604272830057457
+    second: YeterSOLSAG_266
+  - first:
+      213: -128140914929960464
+    second: YeterSOLSAG_267
+  - first:
+      213: 3200564578565423717
+    second: YeterSOLSAG_268
+  - first:
+      213: 4354387650847900812
+    second: YeterSOLSAG_269
+  - first:
+      213: 6206990494800992350
+    second: YeterSOLSAG_270
+  - first:
+      213: 3913836879464516817
+    second: YeterSOLSAG_271
+  - first:
+      213: 6366256229223761562
+    second: YeterSOLSAG_272
+  - first:
+      213: -2521350794224504241
+    second: YeterSOLSAG_273
+  - first:
+      213: 9195175351740203207
+    second: YeterSOLSAG_274
+  - first:
+      213: -296174652170851750
+    second: YeterSOLSAG_275
+  - first:
+      213: -1298188317800767036
+    second: YeterSOLSAG_276
+  - first:
+      213: -8252577855073634248
+    second: YeterSOLSAG_277
+  - first:
+      213: -6127471148278392537
+    second: YeterSOLSAG_278
+  - first:
+      213: -4847993123550421377
+    second: YeterSOLSAG_279
+  - first:
+      213: 4502279392236520184
+    second: YeterSOLSAG_280
+  - first:
+      213: 6198004906677117603
+    second: YeterSOLSAG_281
+  - first:
+      213: -3438229358059050730
+    second: YeterSOLSAG_282
+  - first:
+      213: 44094513749005777
+    second: YeterSOLSAG_283
+  - first:
+      213: -7642507199679568801
+    second: YeterSOLSAG_284
+  - first:
+      213: -1920928362360557150
+    second: YeterSOLSAG_285
+  - first:
+      213: 5147027385985353582
+    second: YeterSOLSAG_286
+  - first:
+      213: 3996765552385721047
+    second: YeterSOLSAG_287
+  - first:
+      213: -7479466433166348361
+    second: YeterSOLSAG_288
+  - first:
+      213: 3619540020808170684
+    second: YeterSOLSAG_289
+  - first:
+      213: -3411131103704936861
+    second: YeterSOLSAG_290
+  - first:
+      213: 1336088865016655868
+    second: YeterSOLSAG_291
+  - first:
+      213: 5840454327373312947
+    second: YeterSOLSAG_292
+  - first:
+      213: -7256809409626849754
+    second: YeterSOLSAG_293
+  - first:
+      213: 5198140125327026332
+    second: YeterSOLSAG_294
+  - first:
+      213: 5314513463361091758
+    second: YeterSOLSAG_295
+  - first:
+      213: 2449970776622416649
+    second: YeterSOLSAG_296
+  - first:
+      213: -9152528509724102981
+    second: YeterSOLSAG_297
+  - first:
+      213: 2054675023566227898
+    second: YeterSOLSAG_298
+  - first:
+      213: -913740519757260647
+    second: YeterSOLSAG_299
+  - first:
+      213: -6330310283914321530
+    second: YeterSOLSAG_300
+  - first:
+      213: -2257385534736469429
+    second: YeterSOLSAG_301
+  - first:
+      213: 9099688695133915490
+    second: YeterSOLSAG_302
+  - first:
+      213: 1336168930289435343
+    second: YeterSOLSAG_303
+  - first:
+      213: 3372227451288789608
+    second: YeterSOLSAG_304
+  - first:
+      213: -1729568849030968480
+    second: YeterSOLSAG_305
+  - first:
+      213: 9222212850970548941
+    second: YeterSOLSAG_306
+  - first:
+      213: 8051603569475765296
+    second: YeterSOLSAG_307
+  - first:
+      213: 5192271932982918990
+    second: YeterSOLSAG_308
+  - first:
+      213: 6162566452841842310
+    second: YeterSOLSAG_309
+  - first:
+      213: 3807707292158229750
+    second: YeterSOLSAG_310
+  - first:
+      213: 2449701229241760829
+    second: YeterSOLSAG_311
+  - first:
+      213: -7397913341951510389
+    second: YeterSOLSAG_312
+  - first:
+      213: 1853075705169111320
+    second: YeterSOLSAG_313
+  - first:
+      213: 7306330760550022807
+    second: YeterSOLSAG_314
+  - first:
+      213: 7276662611020551878
+    second: YeterSOLSAG_315
+  - first:
+      213: -4455420117625460292
+    second: YeterSOLSAG_316
+  - first:
+      213: -3244541245510064588
+    second: YeterSOLSAG_317
+  - first:
+      213: 5489372363775328206
+    second: YeterSOLSAG_318
+  - first:
+      213: 5037434195745960546
+    second: YeterSOLSAG_319
+  - first:
+      213: -5809144544142634974
+    second: YeterSOLSAG_320
+  - first:
+      213: -3411642415515790916
+    second: YeterSOLSAG_321
+  - first:
+      213: -3647419555606197917
+    second: YeterSOLSAG_322
+  - first:
+      213: -2808436013346554106
+    second: YeterSOLSAG_323
+  - first:
+      213: 5503502239467309779
+    second: YeterSOLSAG_324
+  - first:
+      213: -364806192839261198
+    second: YeterSOLSAG_325
+  - first:
+      213: 6938428796936263272
+    second: YeterSOLSAG_326
+  - first:
+      213: -6030060786273527311
+    second: YeterSOLSAG_327
+  - first:
+      213: 1925537735674522886
+    second: YeterSOLSAG_328
+  - first:
+      213: -8937153242192151430
+    second: YeterSOLSAG_329
+  - first:
+      213: 6612719137661402943
+    second: YeterSOLSAG_330
+  - first:
+      213: 8017254408697852735
+    second: YeterSOLSAG_331
+  - first:
+      213: 1783007064023238893
+    second: YeterSOLSAG_332
+  - first:
+      213: -3392426073025831986
+    second: YeterSOLSAG_333
+  - first:
+      213: 3593067897598972581
+    second: YeterSOLSAG_334
+  - first:
+      213: 8048570879511684740
+    second: YeterSOLSAG_335
+  - first:
+      213: -7422728798847191663
+    second: YeterSOLSAG_336
+  - first:
+      213: -1716890892038035057
+    second: YeterSOLSAG_337
+  - first:
+      213: -4801410101557515365
+    second: YeterSOLSAG_338
+  - first:
+      213: 1913380858750696738
+    second: YeterSOLSAG_339
+  - first:
+      213: -8270546833255343218
+    second: YeterSOLSAG_340
+  - first:
+      213: -6568106239910624374
+    second: YeterSOLSAG_341
+  - first:
+      213: -7604070102866987396
+    second: YeterSOLSAG_342
+  - first:
+      213: 5977144098973633311
+    second: YeterSOLSAG_343
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: YeterSOLSAG_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4740f78812e181eb0800000000000000
+      internalID: -4749012677689408396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_1
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 900
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995fc0b716853c320800000000000000
+      internalID: 2577000587485574553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_2
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 900
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ccce21c5beff760800000000000000
+      internalID: 7493967085654822007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_3
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 900
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25394b7d30ebb73f0800000000000000
+      internalID: -901918376644537518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_4
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 900
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e3b7382960a0c50800000000000000
+      internalID: 6632120627597360729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_5
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 900
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6104a62b451bc60800000000000000
+      internalID: 7832134352237500129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878c3772327097ef0800000000000000
+      internalID: -110048868326717320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_7
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 720
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9417fb6a960170730800000000000000
+      internalID: 3965156042878185801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_8
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 720
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3139763b22809600800000000000000
+      internalID: 473021082983018812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_9
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 720
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84fcf22220f1fb20800000000000000
+      internalID: 3166576042424726670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_10
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 720
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7e612b04313c6b0800000000000000
+      internalID: -5277353169761409070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_11
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 720
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a22b90563598870800000000000000
+      internalID: 8685565049780185745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 540
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50a145f623f1c670800000000000000
+      internalID: 8557388115629678682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_13
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 540
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa0c501a51ef70f0800000000000000
+      internalID: -1116926405626819931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_14
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 540
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b473fff14652be070800000000000000
+      internalID: 8136638263738709835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_15
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 540
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ca3a781d80cb590800000000000000
+      internalID: -7657235570419848102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_16
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 540
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b654a23aa0458a0800000000000000
+      internalID: -6317412681388823697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_17
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 540
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08751ed7158740c30800000000000000
+      internalID: 4324713833582122880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819e8e0c2b5c080e0800000000000000
+      internalID: -2269596840663389928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_19
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 360
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356b27470ba766240800000000000000
+      internalID: 4784646552414238291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_20
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 360
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ff10a3078a597c0800000000000000
+      internalID: -4065157888668991720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_21
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 360
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634e3c033dc5f8370800000000000000
+      internalID: 8326976298157335606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_22
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 360
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bbfa05082e69f90800000000000000
+      internalID: -6947116334435026085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_23
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 360
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda4c5a6b9f70b070800000000000000
+      internalID: 8120130433630096091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1b6079ebc315aa0800000000000000
+      internalID: -6174086824872988245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_25
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 180
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dffcba0a9cf65bd0800000000000000
+      internalID: -2641646392870895664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_26
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 180
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f66a356b37010830800000000000000
+      internalID: 4035514692783466230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_27
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 180
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848d4dc9bd9617fb0800000000000000
+      internalID: -4651820548147062712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_28
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 180
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a15d6b096af9cc0800000000000000
+      internalID: -3702057228202337755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_29
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 180
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42a97d0f49138f70800000000000000
+      internalID: 9188215492085129807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd365424520e57e0800000000000000
+      internalID: -1774978642727256637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_31
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 0
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a241cd4ac926bc660800000000000000
+      internalID: 7407122437061219370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_32
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 0
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69b279eff0135680800000000000000
+      internalID: -8767645358240908948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_33
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 0
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca118e3d7a1fde20800000000000000
+      internalID: 3377447370773043909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_34
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 0
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf7ed4d44fabeb20800000000000000
+      internalID: 3164815873321893851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YeterSOLSAG_35
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 0
+        width: 426
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713e99a36330b3170800000000000000
+      internalID: 8159118681358066455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 22e0bcd509c697446884838e1fa7b57d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":6.0},"gridSpriteSize":{"x":426.0,"y":180.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      YeterSOLSAG_0: -4749012677689408396
+      YeterSOLSAG_1: 2577000587485574553
+      YeterSOLSAG_10: -5277353169761409070
+      YeterSOLSAG_11: 8685565049780185745
+      YeterSOLSAG_12: 8557388115629678682
+      YeterSOLSAG_13: -1116926405626819931
+      YeterSOLSAG_14: 8136638263738709835
+      YeterSOLSAG_15: -7657235570419848102
+      YeterSOLSAG_16: -6317412681388823697
+      YeterSOLSAG_17: 4324713833582122880
+      YeterSOLSAG_18: -2269596840663389928
+      YeterSOLSAG_19: 4784646552414238291
+      YeterSOLSAG_2: 7493967085654822007
+      YeterSOLSAG_20: -4065157888668991720
+      YeterSOLSAG_21: 8326976298157335606
+      YeterSOLSAG_22: -6947116334435026085
+      YeterSOLSAG_23: 8120130433630096091
+      YeterSOLSAG_24: -6174086824872988245
+      YeterSOLSAG_25: -2641646392870895664
+      YeterSOLSAG_26: 4035514692783466230
+      YeterSOLSAG_27: -4651820548147062712
+      YeterSOLSAG_28: -3702057228202337755
+      YeterSOLSAG_29: 9188215492085129807
+      YeterSOLSAG_3: -901918376644537518
+      YeterSOLSAG_30: -1774978642727256637
+      YeterSOLSAG_31: 7407122437061219370
+      YeterSOLSAG_32: -8767645358240908948
+      YeterSOLSAG_33: 3377447370773043909
+      YeterSOLSAG_34: 3164815873321893851
+      YeterSOLSAG_35: 8159118681358066455
+      YeterSOLSAG_4: 6632120627597360729
+      YeterSOLSAG_5: 7832134352237500129
+      YeterSOLSAG_6: -110048868326717320
+      YeterSOLSAG_7: 3965156042878185801
+      YeterSOLSAG_8: 473021082983018812
+      YeterSOLSAG_9: 3166576042424726670
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

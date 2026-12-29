@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: f6d49faddf1247547b2f0dbaf6bcd093
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2803931139553610239
+    second: Level1_Props_Sheet_0
+  - first:
+      213: 2850042423509859779
+    second: Level1_Props_Sheet_1
+  - first:
+      213: 4352036238619971296
+    second: Level1_Props_Sheet_2
+  - first:
+      213: -6425015496089536302
+    second: Level1_Props_Sheet_3
+  - first:
+      213: -5449710528964141968
+    second: Level1_Props_Sheet_4
+  - first:
+      213: 4130247627440634949
+    second: Level1_Props_Sheet_5
+  - first:
+      213: -7328562731176177167
+    second: Level1_Props_Sheet_6
+  - first:
+      213: 7298571663594182832
+    second: Level1_Props_Sheet_7
+  - first:
+      213: 7590360170557919702
+    second: Level1_Props_Sheet_8
+  - first:
+      213: 7819021729653274020
+    second: Level1_Props_Sheet_9
+  - first:
+      213: -9118909903429139182
+    second: Level1_Props_Sheet_10
+  - first:
+      213: 8555266089622225388
+    second: Level1_Props_Sheet_11
+  - first:
+      213: -2211483442810833352
+    second: Level1_Props_Sheet_12
+  - first:
+      213: -3026523783566272519
+    second: Level1_Props_Sheet_13
+  - first:
+      213: 1487874899615823509
+    second: Level1_Props_Sheet_14
+  - first:
+      213: -2697880742492095356
+    second: Level1_Props_Sheet_15
+  - first:
+      213: -1122545726925036626
+    second: Level1_Props_Sheet_16
+  - first:
+      213: 300567243543036383
+    second: Level1_Props_Sheet_17
+  - first:
+      213: -4649629120997143031
+    second: Level1_Props_Sheet_18
+  - first:
+      213: 9027742580191710111
+    second: Level1_Props_Sheet_19
+  - first:
+      213: 1960496427972533232
+    second: Level1_Props_Sheet_20
+  - first:
+      213: 3066000316804807605
+    second: Level1_Props_Sheet_21
+  - first:
+      213: -2054558711035606510
+    second: Level1_Props_Sheet_22
+  - first:
+      213: -3927237598744470839
+    second: Level1_Props_Sheet_23
+  - first:
+      213: -1610425757336541024
+    second: Level1_Props_Sheet_24
+  - first:
+      213: 3348043652764723614
+    second: Level1_Props_Sheet_25
+  - first:
+      213: -5434021454599206870
+    second: Level1_Props_Sheet_26
+  - first:
+      213: -1001932135179922732
+    second: Level1_Props_Sheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 191
+        width: 25
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10630440c7f6619d0800000000000000
+      internalID: -2803931139553610239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 127
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd3918eb726d8720800000000000000
+      internalID: 2850042423509859779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 191
+        width: 29
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee0294a6e9856c30800000000000000
+      internalID: 4352036238619971296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 191
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8f33f8272c5d6a0800000000000000
+      internalID: -6425015496089536302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 191
+        width: 64
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cd260d52dbe54b0800000000000000
+      internalID: -5449710528964141968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 127
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cbffb8556915930800000000000000
+      internalID: 4130247627440634949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 127
+        width: 55
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1d31e3607bb4a90800000000000000
+      internalID: -7328562731176177167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 191
+        width: 38
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b85340324cb94560800000000000000
+      internalID: 7298571663594182832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 191
+        width: 64
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1d0631c50665960800000000000000
+      internalID: 7590360170557919702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 127
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a53b0f06deb28c60800000000000000
+      internalID: 7819021729653274020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 127
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2158053c1cf137180800000000000000
+      internalID: -9118909903429139182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 127
+        width: 64
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1c0e64e296ab670800000000000000
+      internalID: 8555266089622225388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 129
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8363a94968b3f41e0800000000000000
+      internalID: -2211483442810833352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 128
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7d24077a0aff5d0800000000000000
+      internalID: -3026523783566272519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 64
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59632dd865ef5a410800000000000000
+      internalID: 1487874899615823509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 63
+        width: 64
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c346932c33f8ad0800000000000000
+      internalID: -2697880742492095356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 63
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3208edb9aeb60f0800000000000000
+      internalID: -1122545726925036626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 70
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd14086c054db2400800000000000000
+      internalID: 300567243543036383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 64
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e47a103f2397fb0800000000000000
+      internalID: -4649629120997143031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 63
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bceffab0cf84d70800000000000000
+      internalID: 9027742580191710111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 63
+        width: 49
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb99b43d15153b10800000000000000
+      internalID: 1960496427972533232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 63
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbb2643b0f9c8a20800000000000000
+      internalID: 3066000316804807605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ac982ecbdbc73e0800000000000000
+      internalID: -2054558711035606510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca174a1636af79c0800000000000000
+      internalID: -3927237598744470839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8e0dc5e4e96a9e0800000000000000
+      internalID: -1610425757336541024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99ea87a6f3a67e20800000000000000
+      internalID: 3348043652764723614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2843c8174a7694b0800000000000000
+      internalID: -5434021454599206870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level1_Props_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d25d81180c6812f0800000000000000
+      internalID: -1001932135179922732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Level1_Props_Sheet_0: -2803931139553610239
+      Level1_Props_Sheet_1: 2850042423509859779
+      Level1_Props_Sheet_10: -9118909903429139182
+      Level1_Props_Sheet_11: 8555266089622225388
+      Level1_Props_Sheet_12: -2211483442810833352
+      Level1_Props_Sheet_13: -3026523783566272519
+      Level1_Props_Sheet_14: 1487874899615823509
+      Level1_Props_Sheet_15: -2697880742492095356
+      Level1_Props_Sheet_16: -1122545726925036626
+      Level1_Props_Sheet_17: 300567243543036383
+      Level1_Props_Sheet_18: -4649629120997143031
+      Level1_Props_Sheet_19: 9027742580191710111
+      Level1_Props_Sheet_2: 4352036238619971296
+      Level1_Props_Sheet_20: 1960496427972533232
+      Level1_Props_Sheet_21: 3066000316804807605
+      Level1_Props_Sheet_22: -2054558711035606510
+      Level1_Props_Sheet_23: -3927237598744470839
+      Level1_Props_Sheet_24: -1610425757336541024
+      Level1_Props_Sheet_25: 3348043652764723614
+      Level1_Props_Sheet_26: -5434021454599206870
+      Level1_Props_Sheet_27: -1001932135179922732
+      Level1_Props_Sheet_3: -6425015496089536302
+      Level1_Props_Sheet_4: -5449710528964141968
+      Level1_Props_Sheet_5: 4130247627440634949
+      Level1_Props_Sheet_6: -7328562731176177167
+      Level1_Props_Sheet_7: 7298571663594182832
+      Level1_Props_Sheet_8: 7590360170557919702
+      Level1_Props_Sheet_9: 7819021729653274020
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,2 +1,12 @@
 fileFormatVersion: 2
 guid: 2caac51d8b4379f41a10d1f4655f70f9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - zincirMateryali: {fileID: 2100000, guid: 2a27d024c505ba64491aeec57e1d2896, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

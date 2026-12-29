@@ -1,16 +1,36 @@
-using UnityEngine;
+
 using TMPro;
+using UnityEngine;
 using UnityEngine.UI;
 
 public class ShopManager : MonoBehaviour
 {
     [Header("Referanslar")]
     public PlayerMovement player;
+    public WaveManager waveManager;
+
+    [Header("Maðaza & Slot Dengesi (30 Dalga / 100 Seviye)")]
+    [Tooltip("Ayný anda sahip olunabilecek maksimum farklý eþya slotu.")]
+    public int maksimumAktifSlot = 12;
+    [Range(1, 200)] public int maksimumSeviye = 100;
+    public int temelMaliyet = 10;
+    public int seviyeBasinaEkMaliyet = 2;
+
+    [Header("Zayýf Baþlangýç & 30 Dalga Güçlenme")]
+    [Range(0.05f, 1f)] public float baslangicGucCarpani = 0.25f;
+    [Range(0.01f, 0.5f)] public float seviyeBasinaGucArtisi = 0.045f;
+    public float maxEsyaGucCarpani = 5.0f;
+
+    [Header("Dalga & Uzun Süreli Maliyet Ölçekleme")]
+    public float dalgaBasinaMaliyetArtisi = 0.02f;
+    public float maxDalgaCarpani = 1.75f;
+    [Range(1.005f, 1.08f)] public float seviyeEgilimCarpani = 1.022f;
 
     [Header("1. Eþya: Arc Orb")]
     public GameObject arcOrbPrefab;
     public Button arcOrbButton;
     public TMP_Text arcOrbYaziText;
+    [Range(0.5f, 2f)] public float arcOrbMaliyetCarpani = 1.0f;
     private int arcOrbSeviye = 0;
     private ArcOrb aktifOrbScript;
 
@@ -18,6 +38,7 @@ public class ShopManager : MonoBehaviour
     public GameObject ashRupturePrefab;
     public Button ashRuptureButton;
     public TMP_Text ashRuptureYaziText;
+    [Range(0.5f, 2f)] public float ashRuptureMaliyetCarpani = 1.05f;
     private int ashRuptureSeviye = 0;
     private AshRupture aktifRuptureScript;
 
@@ -25,6 +46,7 @@ public class ShopManager : MonoBehaviour
     public GameObject spikeSpawnerPrefab;
     public Button spikeButton;
     public TMP_Text spikeYaziText;
+    [Range(0.5f, 2f)] public float spikeMaliyetCarpani = 1.0f;
     private int spikeSeviye = 0;
     private GallowsSpikeSpawner aktifSpikeScript;
 
@@ -32,6 +54,7 @@ public class ShopManager : MonoBehaviour
     public GameObject poolSpawnerPrefab;
     public Button poolButton;
     public TMP_Text poolYaziText;
+    [Range(0.5f, 2f)] public float poolMaliyetCarpani = 1.05f;
     private int poolSeviye = 0;
     private ShroudPoolSpawner aktifPoolScript;
 
@@ -39,6 +62,7 @@ public class ShopManager : MonoBehaviour
     public GameObject cleavePrefab;
     public Button cleaveButton;
     public TMP_Text cleaveYaziText;
+    [Range(0.5f, 2f)] public float cleaveMaliyetCarpani = 1.0f;
     private int cleaveSeviye = 0;
     private HystericCleaveSpawner aktifCleaveScript;
 
@@ -46,6 +70,7 @@ public class ShopManager : MonoBehaviour
     public GameObject stepPrefab;
     public Button stepButton;
     public TMP_Text stepYaziText;
+    [Range(0.5f, 2f)] public float stepMaliyetCarpani = 0.95f;
     private int stepSeviye = 0;
     private BleedingStepsSpawner aktifStepScript;
 
@@ -53,6 +78,7 @@ public class ShopManager : MonoBehaviour
     public GameObject leaveMeAlonePrefab;
     public Button leaveMeAloneButton;
     public TMP_Text leaveMeAloneYaziText;
+    [Range(0.5f, 2f)] public float leaveMeAloneMaliyetCarpani = 1.05f;
     private int leaveMeAloneSeviye = 0;
     private LeaveMeAlone aktifLeaveMeAloneScript;
 
@@ -60,6 +86,7 @@ public class ShopManager : MonoBehaviour
     public GameObject shadowPrefab;
     public Button shadowButton;
     public TMP_Text shadowYaziText;
+    [Range(0.5f, 2f)] public float shadowMaliyetCarpani = 1.15f;
     private int shadowSeviye = 0;
     private ShadowCompanion aktifShadowScript;
 
@@ -67,6 +94,7 @@ public class ShopManager : MonoBehaviour
     public GameObject mistakesPrefab;
     public Button mistakesButton;
     public TMP_Text mistakesYaziText;
+    [Range(0.5f, 2f)] public float mistakesMaliyetCarpani = 1.0f;
     private int mistakesSeviye = 0;
     private EchoOfMistakesSpawner aktifMistakesScript;
 
@@ -74,409 +102,631 @@ public class ShopManager : MonoBehaviour
     public GameObject dontDiePrefab;
     public Button dontDieButton;
     public TMP_Text dontDieYaziText;
+    [Range(0.5f, 2f)] public float dontDieMaliyetCarpani = 1.15f;
     private int dontDieSeviye = 0;
     private DontDieForMeSpawner aktifDontDieScript;
 
-    [Header("11. Eþya: Hayatta Kalanýn Azabý (Survivor's Guilt)")]
+    [Header("11. Eþya: Hayatta Kalanýn Azabý")]
+    public Material guiltChainMat;
+    public Sprite[] guiltKareleri;
     public Button guiltButton;
     public TMP_Text guiltYaziText;
+    [Range(0.5f, 2f)] public float guiltMaliyetCarpani = 1.10f;
     private int guiltSeviye = 0;
     private SurvivorGuiltSpawner aktifGuiltScript;
 
-    [Header("12. Eþya: Yolun Sonu (End of the Road)")]
+    [Header("12. Eþya: Yolun Sonu")]
     public GameObject endOfRoadPrefab;
     public Button endOfRoadButton;
     public TMP_Text endOfRoadYaziText;
+    [Range(0.5f, 2f)] public float endOfRoadMaliyetCarpani = 1.20f;
     private int endOfRoadSeviye = 0;
     private EndOfTheRoadSpawner aktifEndOfRoadScript;
 
-    void Start()
+    private int sonBilinenKan = -1;
+
+    public int GetSeviye(int index)
     {
+        switch (index)
+        {
+            case 0: return arcOrbSeviye;
+            case 1: return ashRuptureSeviye;
+            case 2: return spikeSeviye;
+            case 3: return poolSeviye;
+            case 4: return cleaveSeviye;
+            case 5: return stepSeviye;
+            case 6: return leaveMeAloneSeviye;
+            case 7: return shadowSeviye;
+            case 8: return mistakesSeviye;
+            case 9: return dontDieSeviye;
+            case 10: return guiltSeviye;
+            case 11: return endOfRoadSeviye;
+            default: return 0;
+        }
+    }
+
+    private int MevcutKan()
+    {
+        if (BloodManager.Instance != null)
+            return BloodManager.Instance.CurrentBlood;
+
         if (player == null)
             player = FindFirstObjectByType<PlayerMovement>();
+
+        return player != null ? player.currentBlood : 0;
+    }
+
+    private bool KanHarca(int miktar)
+    {
+        if (miktar <= 0)
+            return true;
+
+        if (BloodManager.Instance != null)
+            return BloodManager.Instance.SpendBlood(miktar);
+
+        if (player == null)
+            player = FindFirstObjectByType<PlayerMovement>();
+
+        return player != null && player.SpendBlood(miktar);
+    }
+
+    private void Awake()
+    {
+        ReferanslariBul();
+    }
+
+    private void Start()
+    {
+        ReferanslariBul();
+        EsyaGucunuOyuncuyaYansit();
+        GuncelleUI();
+    }
+
+    private void OnEnable()
+    {
+        ReferanslariBul();
+
+        if (BloodManager.Instance != null)
+        {
+            BloodManager.Instance.OnBloodChanged -= HandleBloodChanged;
+            BloodManager.Instance.OnBloodChanged += HandleBloodChanged;
+        }
 
         GuncelleUI();
     }
 
+    private void OnDisable()
+    {
+        if (BloodManager.Instance != null)
+            BloodManager.Instance.OnBloodChanged -= HandleBloodChanged;
+    }
+
+    private void ReferanslariBul()
+    {
+        if (player == null)
+            player = FindFirstObjectByType<PlayerMovement>();
+
+        if (waveManager == null)
+            waveManager = FindFirstObjectByType<WaveManager>();
+    }
+
+    private void HandleBloodChanged(int _)
+    {
+        GuncelleUI();
+    }
+
+    private void Update()
+    {
+        if (player == null)
+            player = FindFirstObjectByType<PlayerMovement>();
+
+        int guncelKan = MevcutKan();
+
+        if (guncelKan != sonBilinenKan)
+            GuncelleUI();
+    }
+
+    public void KanDegisti()
+    {
+        GuncelleUI();
+    }
+
+    private int AktifSlotSayisi()
+    {
+        int sayi = 0;
+
+        if (arcOrbSeviye > 0) sayi++;
+        if (ashRuptureSeviye > 0) sayi++;
+        if (spikeSeviye > 0) sayi++;
+        if (poolSeviye > 0) sayi++;
+        if (cleaveSeviye > 0) sayi++;
+        if (stepSeviye > 0) sayi++;
+        if (leaveMeAloneSeviye > 0) sayi++;
+        if (shadowSeviye > 0) sayi++;
+        if (mistakesSeviye > 0) sayi++;
+        if (dontDieSeviye > 0) sayi++;
+        if (guiltSeviye > 0) sayi++;
+        if (endOfRoadSeviye > 0) sayi++;
+
+        return sayi;
+    }
+
+    private bool YeniEsyaAlinabilirMi(int mevcutSeviye)
+    {
+        if (mevcutSeviye > 0)
+            return true;
+
+        return AktifSlotSayisi() < Mathf.Max(0, maksimumAktifSlot);
+    }
+
+    private float DalgaMaliyetCarpaniAl()
+    {
+        if (waveManager == null)
+            waveManager = FindFirstObjectByType<WaveManager>();
+
+        int dalga = waveManager != null
+            ? Mathf.Max(1, waveManager.CurrentWave)
+            : 1;
+
+        float carpan = 1f +
+            ((dalga - 1) * Mathf.Max(0f, dalgaBasinaMaliyetArtisi));
+
+        return Mathf.Clamp(
+            carpan,
+            1f,
+            Mathf.Max(1f, maxDalgaCarpani)
+        );
+    }
+
+    public float EsyaGucCarpaniHesapla(int seviye)
+    {
+        if (seviye <= 0)
+            return 0f;
+
+        float carpan = baslangicGucCarpani +
+            ((seviye - 1) * seviyeBasinaGucArtisi);
+
+        return Mathf.Clamp(
+            carpan,
+            baslangicGucCarpani,
+            Mathf.Max(baslangicGucCarpani, maxEsyaGucCarpani)
+        );
+    }
+
+    private float OrtalamaAktifEsyaGucu()
+    {
+        float toplam = 0f;
+        int aktifAdet = 0;
+
+        void Ekle(int seviye)
+        {
+            if (seviye <= 0)
+                return;
+
+            toplam += EsyaGucCarpaniHesapla(seviye);
+            aktifAdet++;
+        }
+
+        Ekle(arcOrbSeviye);
+        Ekle(ashRuptureSeviye);
+        Ekle(spikeSeviye);
+        Ekle(poolSeviye);
+        Ekle(cleaveSeviye);
+        Ekle(stepSeviye);
+        Ekle(leaveMeAloneSeviye);
+        Ekle(shadowSeviye);
+        Ekle(mistakesSeviye);
+        Ekle(dontDieSeviye);
+        Ekle(guiltSeviye);
+        Ekle(endOfRoadSeviye);
+
+        return aktifAdet > 0
+            ? toplam / aktifAdet
+            : baslangicGucCarpani;
+    }
+
+    private void EsyaGucunuOyuncuyaYansit()
+    {
+        if (player == null)
+            return;
+
+        float ortalamaGuc = OrtalamaAktifEsyaGucu();
+
+        player.esyaHasarCarpani = Mathf.Clamp(
+            ortalamaGuc,
+            0.15f,
+            maxEsyaGucCarpani
+        );
+    }
+
+    private int MaliyetHesapla(int mevcutSeviye, float esyaCarpani = 1f)
+    {
+        int seviyeIndex = Mathf.Max(0, mevcutSeviye);
+
+        float seviyeKatkisi =
+            seviyeIndex * Mathf.Max(1, seviyeBasinaEkMaliyet);
+
+        float yumusakEgilim =
+            Mathf.Pow(seviyeEgilimCarpani, seviyeIndex);
+
+        float hamMaliyet =
+            (Mathf.Max(1, temelMaliyet) + seviyeKatkisi) *
+            yumusakEgilim;
+
+        float toplamCarpan =
+            DalgaMaliyetCarpaniAl() * Mathf.Max(0.1f, esyaCarpani);
+
+        return Mathf.Max(
+            1,
+            Mathf.RoundToInt(hamMaliyet * toplamCarpan)
+        );
+    }
+
+    private bool SatinAlmaOnKontrol(
+        int mevcutSeviye,
+        bool prefabGerekli,
+        GameObject prefab,
+        float esyaCarpani)
+    {
+        ReferanslariBul();
+
+        if (player == null)
+            return false;
+
+        if (mevcutSeviye >= maksimumSeviye)
+            return false;
+
+        if (!YeniEsyaAlinabilirMi(mevcutSeviye))
+            return false;
+
+        if (mevcutSeviye == 0 && prefabGerekli && prefab == null)
+            return false;
+
+        int maliyet = MaliyetHesapla(mevcutSeviye, esyaCarpani);
+
+        if (MevcutKan() < maliyet)
+            return false;
+
+        return KanHarca(maliyet);
+    }
+
     public void ArcOrbSatinAl()
     {
-        if (arcOrbSeviye >= 3) return;
-        int maliyet = (arcOrbSeviye == 0) ? 10 : (arcOrbSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(arcOrbSeviye, true, arcOrbPrefab, arcOrbMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (arcOrbSeviye == 0)
         {
-            arcOrbSeviye++;
-            if (arcOrbSeviye == 1)
+            GameObject obj = Instantiate(
+                arcOrbPrefab,
+                player.transform.position + Vector3.right * 2f,
+                Quaternion.identity
+            );
+
+            aktifOrbScript = obj.GetComponent<ArcOrb>();
+
+            if (aktifOrbScript == null)
             {
-                GameObject orbObj = Instantiate(arcOrbPrefab, player.transform.position + Vector3.right * 2f, Quaternion.identity);
-                aktifOrbScript = orbObj.GetComponent<ArcOrb>();
-                if (aktifOrbScript != null)
-                {
-                    aktifOrbScript.oyuncu = player.transform;
-                    aktifOrbScript.SeviyeGuncelle(arcOrbSeviye);
-                }
+                Debug.LogError("Arc Orb prefabýnda ArcOrb scripti bulunamadý.");
+                Destroy(obj);
+                return;
             }
-            else if (aktifOrbScript != null)
-            {
-                aktifOrbScript.SeviyeGuncelle(arcOrbSeviye);
-            }
-            GuncelleUI();
+
+            aktifOrbScript.oyuncu = player.transform;
         }
+
+        arcOrbSeviye++;
+        aktifOrbScript.SeviyeGuncelle(arcOrbSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void AshRuptureSatinAl()
     {
-        if (ashRuptureSeviye >= 3) return;
-        int maliyet = (ashRuptureSeviye == 0) ? 10 : (ashRuptureSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(ashRuptureSeviye, true, ashRupturePrefab, ashRuptureMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (ashRuptureSeviye == 0)
         {
-            ashRuptureSeviye++;
-            if (ashRuptureSeviye == 1)
+            GameObject obj = Instantiate(
+                ashRupturePrefab,
+                player.transform.position,
+                Quaternion.identity
+            );
+
+            aktifRuptureScript = obj.GetComponent<AshRupture>();
+
+            if (aktifRuptureScript == null)
             {
-                GameObject ruptureObj = Instantiate(ashRupturePrefab, player.transform.position, Quaternion.identity);
-                aktifRuptureScript = ruptureObj.GetComponent<AshRupture>();
-                if (aktifRuptureScript != null)
-                {
-                    aktifRuptureScript.oyuncu = player.transform;
-                    aktifRuptureScript.SeviyeGuncelle(ashRuptureSeviye);
-                }
+                Debug.LogError("Ash Rupture prefabýnda AshRupture scripti bulunamadý.");
+                Destroy(obj);
+                return;
             }
-            else if (aktifRuptureScript != null)
-            {
-                aktifRuptureScript.SeviyeGuncelle(ashRuptureSeviye);
-            }
-            GuncelleUI();
+
+            aktifRuptureScript.oyuncu = player.transform;
         }
+
+        ashRuptureSeviye++;
+        aktifRuptureScript.SeviyeGuncelle(ashRuptureSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void SpikeSatinAl()
     {
-        if (spikeSeviye >= 3) return;
-        int maliyet = (spikeSeviye == 0) ? 10 : (spikeSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(spikeSeviye, true, spikeSpawnerPrefab, spikeMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (spikeSeviye == 0)
         {
-            spikeSeviye++;
-            if (spikeSeviye == 1)
+            GameObject obj = Instantiate(
+                spikeSpawnerPrefab,
+                player.transform.position,
+                Quaternion.identity
+            );
+
+            aktifSpikeScript = obj.GetComponent<GallowsSpikeSpawner>();
+
+            if (aktifSpikeScript == null)
             {
-                GameObject spawnerObj = Instantiate(spikeSpawnerPrefab, player.transform.position, Quaternion.identity);
-                aktifSpikeScript = spawnerObj.GetComponent<GallowsSpikeSpawner>();
-                if (aktifSpikeScript != null)
-                {
-                    aktifSpikeScript.oyuncu = player.transform;
-                    aktifSpikeScript.SeviyeGuncelle(spikeSeviye);
-                }
+                Debug.LogError("Spike prefabýnda GallowsSpikeSpawner scripti bulunamadý.");
+                Destroy(obj);
+                return;
             }
-            else if (aktifSpikeScript != null)
-            {
-                aktifSpikeScript.SeviyeGuncelle(spikeSeviye);
-            }
-            GuncelleUI();
+
+            aktifSpikeScript.oyuncu = player.transform;
         }
+
+        spikeSeviye++;
+        aktifSpikeScript.SeviyeGuncelle(spikeSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void ShroudPoolSatinAl()
     {
-        if (poolSeviye >= 3) return;
-        int maliyet = (poolSeviye == 0) ? 10 : (poolSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(poolSeviye, true, poolSpawnerPrefab, poolMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (poolSeviye == 0)
         {
-            poolSeviye++;
-            if (poolSeviye == 1)
-            {
-                aktifPoolScript = player.gameObject.AddComponent<ShroudPoolSpawner>();
-                aktifPoolScript.poolPrefab = poolSpawnerPrefab;
-                aktifPoolScript.SeviyeGuncelle(poolSeviye);
-            }
-            else if (aktifPoolScript != null)
-            {
-                aktifPoolScript.SeviyeGuncelle(poolSeviye);
-            }
-            GuncelleUI();
+            aktifPoolScript = player.gameObject.AddComponent<ShroudPoolSpawner>();
+            aktifPoolScript.poolPrefab = poolSpawnerPrefab;
         }
+
+        poolSeviye++;
+        aktifPoolScript.SeviyeGuncelle(poolSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void HystericCleaveSatinAl()
     {
-        if (cleaveSeviye >= 3) return;
-        int maliyet = (cleaveSeviye == 0) ? 10 : (cleaveSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(cleaveSeviye, true, cleavePrefab, cleaveMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (cleaveSeviye == 0)
         {
-            cleaveSeviye++;
-            if (cleaveSeviye == 1)
-            {
-                aktifCleaveScript = player.gameObject.AddComponent<HystericCleaveSpawner>();
-                aktifCleaveScript.cleavePrefab = cleavePrefab;
-                aktifCleaveScript.SeviyeGuncelle(cleaveSeviye);
-            }
-            else if (aktifCleaveScript != null)
-            {
-                aktifCleaveScript.SeviyeGuncelle(cleaveSeviye);
-            }
-            GuncelleUI();
+            aktifCleaveScript = player.gameObject.AddComponent<HystericCleaveSpawner>();
+            aktifCleaveScript.cleavePrefab = cleavePrefab;
         }
+
+        cleaveSeviye++;
+        aktifCleaveScript.SeviyeGuncelle(cleaveSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void BleedingStepsSatinAl()
     {
-        if (stepSeviye >= 3) return;
-        int maliyet = (stepSeviye == 0) ? 10 : (stepSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(stepSeviye, true, stepPrefab, stepMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (stepSeviye == 0)
         {
-            stepSeviye++;
-            if (stepSeviye == 1)
-            {
-                aktifStepScript = player.gameObject.AddComponent<BleedingStepsSpawner>();
-                aktifStepScript.stepPrefab = stepPrefab;
-                aktifStepScript.SeviyeGuncelle(stepSeviye);
-            }
-            else if (aktifStepScript != null)
-            {
-                aktifStepScript.SeviyeGuncelle(stepSeviye);
-            }
-            GuncelleUI();
+            aktifStepScript = player.gameObject.AddComponent<BleedingStepsSpawner>();
+            aktifStepScript.stepPrefab = stepPrefab;
         }
+
+        stepSeviye++;
+        aktifStepScript.SeviyeGuncelle(stepSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void LeaveMeAloneSatinAl()
     {
-        if (leaveMeAloneSeviye >= 3) return;
-        int maliyet = (leaveMeAloneSeviye == 0) ? 10 : (leaveMeAloneSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(leaveMeAloneSeviye, true, leaveMeAlonePrefab, leaveMeAloneMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (leaveMeAloneSeviye == 0)
         {
-            leaveMeAloneSeviye++;
-            if (leaveMeAloneSeviye == 1)
+            GameObject obj = Instantiate(
+                leaveMeAlonePrefab,
+                player.transform.position,
+                Quaternion.identity
+            );
+
+            aktifLeaveMeAloneScript = obj.GetComponent<LeaveMeAlone>();
+
+            if (aktifLeaveMeAloneScript == null)
             {
-                GameObject auraObj = Instantiate(leaveMeAlonePrefab, player.transform.position, Quaternion.identity);
-                aktifLeaveMeAloneScript = auraObj.GetComponent<LeaveMeAlone>();
-                if (aktifLeaveMeAloneScript != null)
-                {
-                    aktifLeaveMeAloneScript.oyuncu = player.transform;
-                    aktifLeaveMeAloneScript.SeviyeGuncelle(leaveMeAloneSeviye);
-                }
+                Debug.LogError("Leave Me Alone prefabýnda LeaveMeAlone scripti bulunamadý.");
+                Destroy(obj);
+                return;
             }
-            else if (aktifLeaveMeAloneScript != null)
-            {
-                aktifLeaveMeAloneScript.SeviyeGuncelle(leaveMeAloneSeviye);
-            }
-            GuncelleUI();
+
+            aktifLeaveMeAloneScript.oyuncu = player.transform;
         }
+
+        leaveMeAloneSeviye++;
+        aktifLeaveMeAloneScript.SeviyeGuncelle(leaveMeAloneSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void ShadowCompanionSatinAl()
     {
-        if (shadowSeviye >= 3) return;
-        int maliyet = (shadowSeviye == 0) ? 10 : (shadowSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(shadowSeviye, true, shadowPrefab, shadowMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (shadowSeviye == 0)
         {
-            shadowSeviye++;
-            if (shadowSeviye == 1)
+            GameObject obj = Instantiate(
+                shadowPrefab,
+                player.transform.position,
+                Quaternion.identity
+            );
+
+            aktifShadowScript = obj.GetComponent<ShadowCompanion>();
+
+            if (aktifShadowScript == null)
             {
-                GameObject shadowObj = Instantiate(shadowPrefab, player.transform.position, Quaternion.identity);
-                aktifShadowScript = shadowObj.GetComponent<ShadowCompanion>();
-                if (aktifShadowScript != null)
-                {
-                    aktifShadowScript.oyuncu = player.transform;
-                    aktifShadowScript.SeviyeGuncelle(shadowSeviye);
-                }
+                Debug.LogError("Shadow prefabýnda ShadowCompanion scripti bulunamadý.");
+                Destroy(obj);
+                return;
             }
-            else if (aktifShadowScript != null)
-            {
-                aktifShadowScript.SeviyeGuncelle(shadowSeviye);
-            }
-            GuncelleUI();
+
+            aktifShadowScript.oyuncu = player.transform;
         }
+
+        shadowSeviye++;
+        aktifShadowScript.SeviyeGuncelle(shadowSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void EchoOfMistakesSatinAl()
     {
-        if (mistakesSeviye >= 3) return;
-        int maliyet = (mistakesSeviye == 0) ? 10 : (mistakesSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(mistakesSeviye, true, mistakesPrefab, mistakesMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (mistakesSeviye == 0)
         {
-            mistakesSeviye++;
-            if (mistakesSeviye == 1)
-            {
-                aktifMistakesScript = player.gameObject.AddComponent<EchoOfMistakesSpawner>();
-                aktifMistakesScript.mistakePrefab = mistakesPrefab;
-                aktifMistakesScript.SeviyeGuncelle(mistakesSeviye);
-            }
-            else if (aktifMistakesScript != null)
-            {
-                aktifMistakesScript.SeviyeGuncelle(mistakesSeviye);
-            }
-            GuncelleUI();
+            aktifMistakesScript = player.gameObject.AddComponent<EchoOfMistakesSpawner>();
+            aktifMistakesScript.mistakePrefab = mistakesPrefab;
         }
+
+        mistakesSeviye++;
+        aktifMistakesScript.SeviyeGuncelle(mistakesSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void DontDieForMeSatinAl()
     {
-        if (dontDieSeviye >= 3) return;
-        int maliyet = (dontDieSeviye == 0) ? 10 : (dontDieSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(dontDieSeviye, true, dontDiePrefab, dontDieMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (dontDieSeviye == 0)
         {
-            dontDieSeviye++;
-            if (dontDieSeviye == 1)
-            {
-                aktifDontDieScript = player.gameObject.AddComponent<DontDieForMeSpawner>();
-                aktifDontDieScript.soulPrefab = dontDiePrefab;
-                aktifDontDieScript.SeviyeGuncelle(dontDieSeviye);
-            }
-            else if (aktifDontDieScript != null)
-            {
-                aktifDontDieScript.SeviyeGuncelle(dontDieSeviye);
-            }
-            GuncelleUI();
+            aktifDontDieScript = player.gameObject.AddComponent<DontDieForMeSpawner>();
+            aktifDontDieScript.soulPrefab = dontDiePrefab;
         }
+
+        dontDieSeviye++;
+        aktifDontDieScript.SeviyeGuncelle(dontDieSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void SurvivorGuiltSatinAl()
     {
-        if (guiltSeviye >= 3) return;
-        int maliyet = (guiltSeviye == 0) ? 10 : (guiltSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(guiltSeviye, false, null, guiltMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (guiltSeviye == 0)
         {
-            guiltSeviye++;
-            if (guiltSeviye == 1)
-            {
-                aktifGuiltScript = player.gameObject.AddComponent<SurvivorGuiltSpawner>();
-                aktifGuiltScript.SeviyeGuncelle(guiltSeviye);
-            }
-            else if (aktifGuiltScript != null)
-            {
-                aktifGuiltScript.SeviyeGuncelle(guiltSeviye);
-            }
-            GuncelleUI();
+            aktifGuiltScript = player.gameObject.AddComponent<SurvivorGuiltSpawner>();
+            aktifGuiltScript.zincirMateryali = guiltChainMat;
+            aktifGuiltScript.zincirKareleri = guiltKareleri;
         }
+
+        guiltSeviye++;
+        aktifGuiltScript.SeviyeGuncelle(guiltSeviye);
+        SatinAlmaSonrasi();
     }
 
     public void EndOfTheRoadSatinAl()
     {
-        if (endOfRoadSeviye >= 3) return;
-        int maliyet = (endOfRoadSeviye == 0) ? 10 : (endOfRoadSeviye == 1 ? 15 : 20);
+        if (!SatinAlmaOnKontrol(endOfRoadSeviye, true, endOfRoadPrefab, endOfRoadMaliyetCarpani))
+            return;
 
-        if (player != null && player.SpendGold(maliyet))
+        if (endOfRoadSeviye == 0)
         {
-            endOfRoadSeviye++;
-            if (endOfRoadSeviye == 1)
-            {
-                aktifEndOfRoadScript = player.gameObject.AddComponent<EndOfTheRoadSpawner>();
-                aktifEndOfRoadScript.projectilePrefab = endOfRoadPrefab;
-                aktifEndOfRoadScript.SeviyeGuncelle(endOfRoadSeviye);
-            }
-            else if (aktifEndOfRoadScript != null)
-            {
-                aktifEndOfRoadScript.SeviyeGuncelle(endOfRoadSeviye);
-            }
-            GuncelleUI();
+            aktifEndOfRoadScript = player.gameObject.AddComponent<EndOfTheRoadSpawner>();
+            aktifEndOfRoadScript.projectilePrefab = endOfRoadPrefab;
+        }
+
+        endOfRoadSeviye++;
+        aktifEndOfRoadScript.SeviyeGuncelle(endOfRoadSeviye);
+        SatinAlmaSonrasi();
+    }
+
+    private void SatinAlmaSonrasi()
+    {
+        EsyaGucunuOyuncuyaYansit();
+        GuncelleUI();
+    }
+
+    private void ButonUIYonet(
+        Button btn,
+        TMP_Text yaziText,
+        string esyaAdi,
+        int seviye,
+        bool slotlarDolu,
+        int guncelKan,
+        float esyaCarpani)
+    {
+        if (yaziText == null)
+            return;
+
+        if (seviye >= maksimumSeviye)
+        {
+            yaziText.text = esyaAdi + "\n(MAKS " + maksimumSeviye + ")";
+
+            if (btn != null)
+                btn.interactable = false;
+
+            return;
+        }
+
+        if (seviye == 0 && slotlarDolu)
+        {
+            yaziText.text = esyaAdi + "\n(SLOT DOLU)";
+
+            if (btn != null)
+                btn.interactable = false;
+
+            return;
+        }
+
+        int maliyet = MaliyetHesapla(seviye, esyaCarpani);
+        bool yeterliKan = guncelKan >= maliyet;
+
+        if (btn != null)
+            btn.interactable = yeterliKan;
+
+        if (seviye == 0)
+        {
+            yaziText.text = esyaAdi + "\n(" + maliyet + " Kan)";
+        }
+        else
+        {
+            yaziText.text =
+                esyaAdi + " (Sev " + (seviye + 1) + ")\n(" + maliyet + " Kan)";
         }
     }
 
-    void GuncelleUI()
+    public void GuncelleUI()
     {
-        if (arcOrbYaziText != null)
-        {
-            int maliyet = (arcOrbSeviye == 0) ? 10 : (arcOrbSeviye == 1 ? 15 : 20);
-            if (arcOrbSeviye >= 3) { arcOrbYaziText.text = "Arc Orb\n(MAKS)"; if (arcOrbButton != null) arcOrbButton.interactable = false; }
-            else if (arcOrbSeviye == 0) arcOrbYaziText.text = "Arc Orb\n(" + maliyet + " Altýn)";
-            else arcOrbYaziText.text = "Arc Orb (Sev " + (arcOrbSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
+        int guncelKan = MevcutKan();
+        sonBilinenKan = guncelKan;
 
-        if (ashRuptureYaziText != null)
-        {
-            int maliyet = (ashRuptureSeviye == 0) ? 10 : (ashRuptureSeviye == 1 ? 15 : 20);
-            if (ashRuptureSeviye >= 3) { ashRuptureYaziText.text = "Kül Patlamasý\n(MAKS)"; if (ashRuptureButton != null) ashRuptureButton.interactable = false; }
-            else if (ashRuptureSeviye == 0) ashRuptureYaziText.text = "Kül Patlamasý\n(" + maliyet + " Altýn)";
-            else ashRuptureYaziText.text = "Kül Patlamasý (Sev " + (ashRuptureSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
+        bool slotlarDolu =
+            AktifSlotSayisi() >= Mathf.Max(0, maksimumAktifSlot);
 
-        if (spikeYaziText != null)
-        {
-            int maliyet = (spikeSeviye == 0) ? 10 : (spikeSeviye == 1 ? 15 : 20);
-            if (spikeSeviye >= 3) { spikeYaziText.text = "Ýnfaz Kazýðý\n(MAKS)"; if (spikeButton != null) spikeButton.interactable = false; }
-            else if (spikeSeviye == 0) spikeYaziText.text = "Ýnfaz Kazýðý\n(" + maliyet + " Altýn)";
-            else spikeYaziText.text = "Ýnfaz Kazýðý (Sev " + (spikeSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (poolYaziText != null)
-        {
-            int maliyet = (poolSeviye == 0) ? 10 : (poolSeviye == 1 ? 15 : 20);
-            if (poolSeviye >= 3) { poolYaziText.text = "Kefen Havuzu\n(MAKS)"; if (poolButton != null) poolButton.interactable = false; }
-            else if (poolSeviye == 0) poolYaziText.text = "Kefen Havuzu\n(" + maliyet + " Altýn)";
-            else poolYaziText.text = "Kefen Havuzu (Sev " + (poolSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (cleaveYaziText != null)
-        {
-            int maliyet = (cleaveSeviye == 0) ? 10 : (cleaveSeviye == 1 ? 15 : 20);
-            if (cleaveSeviye >= 3) { cleaveYaziText.text = "Histerik Feryat\n(MAKS)"; if (cleaveButton != null) cleaveButton.interactable = false; }
-            else if (cleaveSeviye == 0) cleaveYaziText.text = "Histerik Feryat\n(" + maliyet + " Altýn)";
-            else cleaveYaziText.text = "Histerik Feryat (Sev " + (cleaveSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (stepYaziText != null)
-        {
-            int maliyet = (stepSeviye == 0) ? 10 : (stepSeviye == 1 ? 15 : 20);
-            if (stepSeviye >= 3) { stepYaziText.text = "Kanayan Adýmlar\n(MAKS)"; if (stepButton != null) stepButton.interactable = false; }
-            else if (stepSeviye == 0) stepYaziText.text = "Kanayan Adýmlar\n(" + maliyet + " Altýn)";
-            else stepYaziText.text = "Kanayan Adýmlar (Sev " + (stepSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (leaveMeAloneYaziText != null)
-        {
-            int maliyet = (leaveMeAloneSeviye == 0) ? 10 : (leaveMeAloneSeviye == 1 ? 15 : 20);
-            if (leaveMeAloneSeviye >= 3) { leaveMeAloneYaziText.text = "Beni Yalnýz Býrak\n(MAKS)"; if (leaveMeAloneButton != null) leaveMeAloneButton.interactable = false; }
-            else if (leaveMeAloneSeviye == 0) leaveMeAloneYaziText.text = "Beni Yalnýz Býrak\n(" + maliyet + " Altýn)";
-            else leaveMeAloneYaziText.text = "Beni Yalnýz Býrak (Sev " + (leaveMeAloneSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (shadowYaziText != null)
-        {
-            int maliyet = (shadowSeviye == 0) ? 10 : (shadowSeviye == 1 ? 15 : 20);
-            if (shadowSeviye >= 3) { shadowYaziText.text = "Gölge Yoldaþ\n(MAKS)"; if (shadowButton != null) shadowButton.interactable = false; }
-            else if (shadowSeviye == 0) shadowYaziText.text = "Gölge Yoldaþ\n(" + maliyet + " Altýn)";
-            else shadowYaziText.text = "Gölge Yoldaþ (Sev " + (shadowSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (mistakesYaziText != null)
-        {
-            int maliyet = (mistakesSeviye == 0) ? 10 : (mistakesSeviye == 1 ? 15 : 20);
-            if (mistakesSeviye >= 3) { mistakesYaziText.text = "Hatalarýn Dönüþü\n(MAKS)"; if (mistakesButton != null) mistakesButton.interactable = false; }
-            else if (mistakesSeviye == 0) mistakesYaziText.text = "Hatalarýn Dönüþü\n(" + maliyet + " Altýn)";
-            else mistakesYaziText.text = "Hatalarýn Dönüþü (Sev " + (mistakesSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (dontDieYaziText != null)
-        {
-            int maliyet = (dontDieSeviye == 0) ? 10 : (dontDieSeviye == 1 ? 15 : 20);
-            if (dontDieSeviye >= 3) { dontDieYaziText.text = "Benim Ýçin Ölme\n(MAKS)"; if (dontDieButton != null) dontDieButton.interactable = false; }
-            else if (dontDieSeviye == 0) dontDieYaziText.text = "Benim Ýçin Ölme\n(" + maliyet + " Altýn)";
-            else dontDieYaziText.text = "Benim Ýçin Ölme (Sev " + (dontDieSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (guiltYaziText != null)
-        {
-            int maliyet = (guiltSeviye == 0) ? 10 : (guiltSeviye == 1 ? 15 : 20);
-            if (guiltSeviye >= 3) { guiltYaziText.text = "Vicdan Baðý\n(MAKS)"; if (guiltButton != null) guiltButton.interactable = false; }
-            else if (guiltSeviye == 0) guiltYaziText.text = "Vicdan Baðý\n(" + maliyet + " Altýn)";
-            else guiltYaziText.text = "Vicdan Baðý (Sev " + (guiltSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
-
-        if (endOfRoadYaziText != null)
-        {
-            int maliyet = (endOfRoadSeviye == 0) ? 10 : (endOfRoadSeviye == 1 ? 15 : 20);
-            if (endOfRoadSeviye >= 3) { endOfRoadYaziText.text = "Yolun Sonu\n(MAKS)"; if (endOfRoadButton != null) endOfRoadButton.interactable = false; }
-            else if (endOfRoadSeviye == 0) endOfRoadYaziText.text = "Yolun Sonu\n(" + maliyet + " Altýn)";
-            else endOfRoadYaziText.text = "Yolun Sonu (Sev " + (endOfRoadSeviye + 1) + ")\n(" + maliyet + " Altýn)";
-        }
+        ButonUIYonet(arcOrbButton, arcOrbYaziText, "Arc Orb", arcOrbSeviye, slotlarDolu, guncelKan, arcOrbMaliyetCarpani);
+        ButonUIYonet(ashRuptureButton, ashRuptureYaziText, "Kül Patlamasý", ashRuptureSeviye, slotlarDolu, guncelKan, ashRuptureMaliyetCarpani);
+        ButonUIYonet(spikeButton, spikeYaziText, "Ýnfaz Kazýðý", spikeSeviye, slotlarDolu, guncelKan, spikeMaliyetCarpani);
+        ButonUIYonet(poolButton, poolYaziText, "Kefen Havuzu", poolSeviye, slotlarDolu, guncelKan, poolMaliyetCarpani);
+        ButonUIYonet(cleaveButton, cleaveYaziText, "Histerik Feryat", cleaveSeviye, slotlarDolu, guncelKan, cleaveMaliyetCarpani);
+        ButonUIYonet(stepButton, stepYaziText, "Kanayan Adýmlar", stepSeviye, slotlarDolu, guncelKan, stepMaliyetCarpani);
+        ButonUIYonet(leaveMeAloneButton, leaveMeAloneYaziText, "Beni Yalnýz Býrak", leaveMeAloneSeviye, slotlarDolu, guncelKan, leaveMeAloneMaliyetCarpani);
+        ButonUIYonet(shadowButton, shadowYaziText, "Gölge Yoldaþ", shadowSeviye, slotlarDolu, guncelKan, shadowMaliyetCarpani);
+        ButonUIYonet(mistakesButton, mistakesYaziText, "Hatalarýn Dönüþü", mistakesSeviye, slotlarDolu, guncelKan, mistakesMaliyetCarpani);
+        ButonUIYonet(dontDieButton, dontDieYaziText, "Benim Ýçin Ölme", dontDieSeviye, slotlarDolu, guncelKan, dontDieMaliyetCarpani);
+        ButonUIYonet(guiltButton, guiltYaziText, "Vicdan Baðý", guiltSeviye, slotlarDolu, guncelKan, guiltMaliyetCarpani);
+        ButonUIYonet(endOfRoadButton, endOfRoadYaziText, "Yolun Sonu", endOfRoadSeviye, slotlarDolu, guncelKan, endOfRoadMaliyetCarpani);
     }
 }

@@ -1,107 +1,254 @@
+
 using UnityEngine;
 
 public class AshRupture : MonoBehaviour
 {
     [Header("Prefab & Hýz")]
-    public GameObject mermiPrefab;      // Çizdiðin taþ/patlama prefab'ý
-    public float mermiHizi = 8f;        // Taþýn uçuþ hýzý
+    public GameObject mermiPrefab;
+    public float mermiHizi = 9.5f;
 
     [Header("Yetenek Ayarlarý")]
-    public float beklemeSuresi = 3f;
-    public float patlamaYaricapi = 3.5f;
-    public float hasar = 25f;
-    public float savurmaGucu = 4f;
-    public float algilamaMenzili = 12f; // Karakterin ne kadar uzaðýndaki düþmaný görecek
+    public float temelBeklemeSuresi = 3.2f;
+    public float minBeklemeSuresi = 1.1f;
+    public float patlamaYaricapi = 3.2f;
+    public float temelHasar = 25f;
+    public float savurmaGucu = 4.2f;
+    public float algilamaMenzili = 12.5f;
 
     [HideInInspector] public Transform oyuncu;
+
+    private PlayerMovement playerMovement;
     private float sayac;
 
-    void Start()
+    private void Start()
     {
         BulOyuncu();
-        sayac = beklemeSuresi;
+        sayac = 0.6f;
     }
 
-    void Update()
+    private void Update()
     {
         if (oyuncu == null)
         {
             BulOyuncu();
-            return;
+
+            if (oyuncu == null)
+                return;
         }
 
         transform.position = oyuncu.position;
 
         sayac -= Time.deltaTime;
-        if (sayac <= 0f)
+
+        if (sayac > 0f)
+            return;
+
+        Transform hedef = EnUygunHedefiBul();
+
+        if (hedef != null)
         {
-            Transform hedef = EnYakinDusmaniBul();
-            if (hedef != null)
-            {
-                Firlat(hedef.position);
-                sayac = beklemeSuresi;
-            }
+            Firlat(hedef.position);
+
+            sayac = playerMovement != null
+                ? playerMovement.HesaplaBeklemeSuresi(
+                    temelBeklemeSuresi,
+                    minBeklemeSuresi
+                )
+                : Mathf.Max(minBeklemeSuresi, temelBeklemeSuresi);
+        }
+        else
+        {
+            sayac = 0.25f;
         }
     }
 
-    void BulOyuncu()
+    private void BulOyuncu()
     {
-        GameObject p = GameObject.FindGameObjectWithTag("Player");
-        if (p != null) oyuncu = p.transform;
+        GameObject p = null;
+
+        try
+        {
+            p = GameObject.FindGameObjectWithTag("Player");
+        }
+        catch (UnityException)
+        {
+            Debug.LogWarning("AshRupture: Player etiketi tanýmlanmamýþ.");
+            return;
+        }
+
+        if (p != null)
+        {
+            oyuncu = p.transform;
+            playerMovement = p.GetComponent<PlayerMovement>();
+        }
     }
 
-    Transform EnYakinDusmaniBul()
+    private Transform EnUygunHedefiBul()
     {
-        GameObject[] dusmanlar = GameObject.FindGameObjectsWithTag("Enemy");
-        Transform enYakin = null;
-        float enKisaMesafe = algilamaMenzili;
+        GameObject[] dusmanlar;
 
-        foreach (GameObject d in dusmanlar)
+        try
         {
-            float mesafe = Vector2.Distance(transform.position, d.transform.position);
-            if (mesafe < enKisaMesafe)
+            dusmanlar = GameObject.FindGameObjectsWithTag("Enemy");
+        }
+        catch (UnityException)
+        {
+            Debug.LogWarning("AshRupture: Enemy etiketi tanýmlanmamýþ.");
+            return null;
+        }
+
+        if (dusmanlar == null || dusmanlar.Length == 0)
+            return null;
+
+        Transform enIyiHedef = null;
+        float enYuksekSkor = -Mathf.Infinity;
+
+        float kalabalikYaricapiSqr =
+            (patlamaYaricapi * 0.85f) *
+            (patlamaYaricapi * 0.85f);
+
+        float algilamaMenziliSqr =
+            algilamaMenzili * algilamaMenzili;
+
+        Vector2 origin = transform.position;
+
+        for (int i = 0; i < dusmanlar.Length; i++)
+        {
+            GameObject dusman = dusmanlar[i];
+
+            if (dusman == null || !dusman.activeInHierarchy)
+                continue;
+
+            Collider2D col =
+                dusman.GetComponentInChildren<Collider2D>();
+
+            if (col == null || !col.enabled)
+                col = dusman.GetComponent<Collider2D>();
+
+            if (col == null || !col.enabled)
+                continue;
+
+            Vector2 dusmanPozisyonu = dusman.transform.position;
+
+            float mesafeSqr =
+                (dusmanPozisyonu - origin).sqrMagnitude;
+
+            if (mesafeSqr > algilamaMenziliSqr)
+                continue;
+
+            int yakinKalabalik = 0;
+
+            for (int j = 0; j < dusmanlar.Length; j++)
             {
-                enKisaMesafe = mesafe;
-                enYakin = d.transform;
+                GameObject diger = dusmanlar[j];
+
+                if (diger == null || !diger.activeInHierarchy)
+                    continue;
+
+                float farkSqr =
+                    ((Vector2)diger.transform.position -
+                     dusmanPozisyonu).sqrMagnitude;
+
+                if (farkSqr <= kalabalikYaricapiSqr)
+                    yakinKalabalik++;
+            }
+
+            float mesafe = Mathf.Sqrt(mesafeSqr);
+
+            float skor = (yakinKalabalik * 4.5f) - mesafe;
+
+            if (skor > enYuksekSkor)
+            {
+                enYuksekSkor = skor;
+                enIyiHedef = dusman.transform;
             }
         }
 
-        return enYakin;
+        return enIyiHedef;
     }
 
-    void Firlat(Vector3 hedefPozisyonu)
+    private void Firlat(Vector3 hedefPozisyonu)
     {
-        if (mermiPrefab == null) return;
+        if (mermiPrefab == null)
+            return;
 
-        GameObject mermi = Instantiate(mermiPrefab, transform.position, Quaternion.identity);
-        Vector2 firlatmaYonu = (hedefPozisyonu - transform.position).normalized;
+        Vector2 fark =
+            (Vector2)(hedefPozisyonu - transform.position);
 
-        AshRuptureProjectile projectileScript = mermi.GetComponent<AshRuptureProjectile>();
+        Vector2 firlatmaYonu =
+            fark.sqrMagnitude > 0.0001f
+                ? fark.normalized
+                : Vector2.right;
+
+        float aktifHasar = playerMovement != null
+            ? playerMovement.HesaplaHasar(temelHasar)
+            : temelHasar;
+
+        GameObject mermi = Instantiate(
+            mermiPrefab,
+            transform.position,
+            Quaternion.identity
+        );
+
+        AshRuptureProjectile projectileScript =
+            mermi.GetComponent<AshRuptureProjectile>();
+
         if (projectileScript != null)
         {
-            projectileScript.Baslat(firlatmaYonu, mermiHizi, hasar, patlamaYaricapi, savurmaGucu);
+            projectileScript.Baslat(
+                firlatmaYonu,
+                mermiHizi,
+                aktifHasar,
+                patlamaYaricapi,
+                savurmaGucu
+            );
+        }
+        else
+        {
+            Debug.LogError(
+                "AshRupture: Mermi prefabýnda " +
+                "AshRuptureProjectile scripti bulunamadý.",
+                mermi
+            );
+
+            Destroy(mermi);
         }
     }
 
     public void SeviyeGuncelle(int seviye)
     {
-        if (seviye == 1)
+        BulOyuncu();
+
+        if (seviye <= 1)
         {
-            hasar = 25f;
-            patlamaYaricapi = 3.5f;
-            beklemeSuresi = 3f;
+            temelHasar = 25f;
+            patlamaYaricapi = 3.2f;
+            temelBeklemeSuresi = 3.2f;
+            savurmaGucu = 4.2f;
         }
         else if (seviye == 2)
         {
-            hasar = 40f;
-            patlamaYaricapi = 4.2f;
-            beklemeSuresi = 2.5f;
+            temelHasar = 42f;
+            patlamaYaricapi = 3.9f;
+            temelBeklemeSuresi = 2.7f;
+            savurmaGucu = 5.0f;
         }
-        else if (seviye == 3)
+        else
         {
-            hasar = 65f;
-            patlamaYaricapi = 5f;
-            beklemeSuresi = 2f;
+            temelHasar = 62f;
+            patlamaYaricapi = 4.5f;
+            temelBeklemeSuresi = 2.3f;
+            savurmaGucu = 5.8f;
         }
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = new Color(1f, 0.45f, 0.15f, 0.45f);
+
+        Gizmos.DrawWireSphere(
+            transform.position,
+            algilamaMenzili
+        );
     }
 }

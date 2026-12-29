@@ -82,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 8
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5709390505349004823, guid: 5c4a448039e0dbb49b8c056614f8a1b8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -128,8 +128,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.003189087}
-  m_Radius: 0.53507996
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 0.43
 --- !u!114 &1610836677936553726
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -142,12 +142,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c1361bcd808f204e835086b95a9ba26, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcOrb
-  donmeHizi: 220
-  mesafe: 2
-  hasar: 15
-  vurusYaricapi: 0.6
-  vurusAraligi: 0.35
+  donmeHizi: 200
+  mesafe: 2.05
+  hasar: 12
+  vurusAraligi: 0.45
+  patlamaVurusSayisi: 6
+  patlamaYaricapi: 1.85
+  patlamaHasarCarpani: 1.5
   oyuncu: {fileID: 0}
+  uyduMu: 0
 --- !u!95 &4035781694283172182
 Animator:
   serializedVersion: 7

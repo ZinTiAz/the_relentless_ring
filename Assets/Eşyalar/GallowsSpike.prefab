@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 15
+  m_SortingOrder: 11
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8530397589948576305, guid: 2ce8f189e830f6c40b6b737a819cb053, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -108,8 +108,10 @@ MonoBehaviour:
   dususHizi: 12
   hasar: 40
   yakmaSaniyeBasiHasar: 15
-  yakmaYaricapi: 1.6
   yerdeKalmaSuresi: 2.5
+  dikeyKutuBoyutu: {x: 2.52, y: 4.29}
+  yatayKutuBoyutu: {x: 2.21, y: 0.8}
+  kutuOfseti: {x: -0.03, y: 0.23}
 --- !u!95 &-6472497692110619421
 Animator:
   serializedVersion: 7

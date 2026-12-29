@@ -82,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 1, g: 0, b: 0, a: 1}
@@ -180,4 +180,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ok
   mermiHizi: 10
+  baslangicHizCarpani: 0.55
+  hizlanmaSuresi: 0.12
   yokOlmaSuresi: 3
+  itmeGucu: 3.2
+  izBirakAktif: 1
+  dusmanOkRengi: {r: 1, g: 0.2, b: 0.16, a: 0.85}
+  dostOkRengi: {r: 0.55, g: 0.92, b: 1, a: 0.85}
+  carpmaEfektiAktif: 1
+  ufakEsnekTitresim: 1

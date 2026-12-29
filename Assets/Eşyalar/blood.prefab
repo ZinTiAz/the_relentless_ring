@@ -28,7 +28,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.01, y: 0.01, z: 0.05}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -80,7 +80,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 493e3d4c4724c804f8bbebe749c9ff77, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 0.93333334}
@@ -104,5 +104,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e045dc8eee295194488b48ecb5b0df58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BloodSplatter
-  kalmaSuresi: 30
+  kalmaSuresi: 90
   silinmeHizi: 2
+  silinmedenOnceKararsin: 1
+  olcekAraligi: {x: 0.85, y: 1.25}
+  bicimCesitliligiAktif: 1
+  enBoySapmasi: 0.22
+  yansimaVaryasyonuAktif: 1
+  dogusYayilmaSuresi: 0.09
+  dogusBaslangicCarpani: 0.55
+  renkVaryasyonuAktif: 1
+  tonSapmasi: 0.126
+  maksAktifLeke: 400
+  sortingOrder: 2

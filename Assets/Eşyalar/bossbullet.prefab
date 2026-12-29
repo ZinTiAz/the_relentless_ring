@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 3701632114379955737}
   - component: {fileID: 137551429790138771}
   - component: {fileID: 3157157520904360508}
+  - component: {fileID: 5122776571195638030}
+  - component: {fileID: -9083414060097428125}
   m_Layer: 0
   m_Name: bossbullet
   m_TagString: Untagged
@@ -29,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.1, y: 0.1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -81,9 +83,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8832167503239892954, guid: 29296d960694c1848b166dddee9f2813, type: 3}
+  m_Sprite: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -91,7 +93,7 @@ SpriteRenderer:
   m_Size: {x: 19.96, y: 19.97}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!50 &137551429790138771
 Rigidbody2D:
@@ -155,4 +157,38 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 9.985
+  m_Radius: 0.25
+--- !u!114 &5122776571195638030
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3871681928590570131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7204cf8c8e95214fbeb31f22a4b2716, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossBullet
+  damage: 12
+  speed: 6
+  lifeTime: 7
+--- !u!114 &-9083414060097428125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3871681928590570131}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb6f29f90784a3b44863a5c2c43a25d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BrotatoDarknessSource
+  yaricap: 1
+  guc: 0.015
+  organiklik: 0.25
+  yayilma: 0.8
+  parcaGucu: 0.005
+  isikRengi: {r: 0.47058824, g: 0.3853231, b: 0.38039216, a: 0.06666667}
+  sekilTohumu: 0

@@ -1,129 +1,167 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class MainMenu : MonoBehaviour
 {
-    [Header("Paneller")]
-    [Tooltip("Oyun içi duraklatma paneli (Sadece Oyun Sahnesinde Kullanılır)")]
+    [Header("Oyun İçi Paneller")]
     public GameObject pausePanel;
+    public GameObject shopPanel;
 
-    [Tooltip("Ayarlar paneli")]
-    public GameObject settingsPanel;
+    [Header("Ayar Yönetimi")]
+    public SettingsManager settingsManager;
 
     [Header("Sahne Ayarları")]
-    [Tooltip("Başla butonuna basılınca açılacak sahnenin tam adı")]
     public string levelName = "Level1";
 
-    private bool isPaused = false;
+    [Header("Çıkış Ses Ayarı")]
+    [SerializeField] private float quitSoundDelay = 1f;
 
-    void Update()
+    private bool quitStarted;
+
+    private void Update()
     {
-        // ESC tuşu kontrolü
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            // 1. Eğer Ayarlar Paneli açıksa, ESC'ye basınca önce Ayarları kapat ve Pause Paneline dön!
-            if (settingsPanel != null && settingsPanel.activeSelf)
-            {
-                settingsPanel.SetActive(false);
+        if (!Input.GetKeyDown(KeyCode.Escape))
+            return;
 
-                if (pausePanel != null)
-                {
-                    pausePanel.SetActive(true);
-                }
-            }
-            // 2. Ayarlar kapalıysa normal Pause/Resume mantığı çalışsın
-            else if (pausePanel != null)
+        // Mağaza açıkken ESC çalışmasın.
+        if (shopPanel != null && shopPanel.activeSelf)
+            return;
+
+        // Ayarlar açıksa önce ayarları yönet.
+        if (settingsManager != null && settingsManager.IsSettingsOpen)
+        {
+            // Açık kategori varsa yalnızca onu kapat.
+            if (settingsManager.IsCategoryOpen)
             {
-                if (isPaused)
-                {
-                    Resume();
-                }
-                else
-                {
-                    Pause();
-                }
+                settingsManager.CloseCurrentCategory();
+                return;
             }
+
+            // Ayarları kapat.
+            // SettingsManager nereden açıldığını kendisi yönetir.
+            settingsManager.CloseSettings();
+            return;
         }
-    }
 
-    // --- ANA MENÜ BUTONLARI ---
-
-    // 1. BAŞLA (Play) Butonu İçin
-    public void PlayGame()
-    {
-        Time.timeScale = 1f; // Zamanın normal aktığından emin oluyoruz
-        SceneManager.LoadScene(levelName);
-    }
-
-    // 2. AYARLAR (Options) Butonu İçin (Ana menüdeki veya Pause menüsündeki buton için)
-    public void OpenOptions()
-    {
-        if (settingsPanel != null)
+        // Panelin gerçek durumuna göre devam et veya duraklat.
+        if (pausePanel != null && pausePanel.activeSelf)
         {
-            if (pausePanel != null) pausePanel.SetActive(false);
-            settingsPanel.SetActive(true);
+            Resume();
         }
         else
         {
-            Debug.Log("Ayarlar paneli atanmamış!");
+            Pause();
         }
     }
 
-    // 3. ÇIKIŞ (Quit) Butonu İçin
+    // ---------------------------------------------------------
+    // ANA MENÜ
+    // ---------------------------------------------------------
+
+    public void PlayGame()
+    {
+        SesCal("menu_basla");
+
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(levelName);
+    }
+
     public void QuitGame()
     {
-        Debug.Log("Oyundan çıkıldı.");
+        if (quitStarted)
+            return;
 
+        quitStarted = true;
+
+        if (AudioManager.Instance != null)
+        {
+            SesCal("menu_cikis");
+            StartCoroutine(CikisSesiniBekle());
+        }
+        else
+        {
+            OyundanCik();
+        }
+    }
+
+    private IEnumerator CikisSesiniBekle()
+    {
+        yield return new WaitForSecondsRealtime(quitSoundDelay);
+
+        OyundanCik();
+    }
+
+    private void OyundanCik()
+    {
 #if UNITY_EDITOR
-        // Unity Editör'de test ederken Play modunu durdurur
         UnityEditor.EditorApplication.isPlaying = false;
 #else
-        // Gerçek derlenmiş oyunda (.exe / apk vb.) oyunu tamamen kapatır
         Application.Quit();
 #endif
     }
 
-    // --- OYUN İÇİ (PAUSE) BUTONLARI ---
+    // ---------------------------------------------------------
+    // MENÜ SESLERİ
+    // ---------------------------------------------------------
 
-    // Oyun İçi: Oyuna Devam Et Butonu
-    public void Resume()
+    public void PlayMenuClickSound()
     {
-        if (settingsPanel != null) settingsPanel.SetActive(false); // Ayarlar açıksa onu da kapat
-
-        if (pausePanel != null)
-        {
-            pausePanel.SetActive(false);
-            Time.timeScale = 1f;
-            isPaused = false;
-        }
+        SesCal("menu_tiklama");
     }
 
-    // Oyun İçi: Oyunu Duraklat
+    private void SesCal(string clipName, float volume = 1f)
+    {
+        if (AudioManager.Instance == null)
+        {
+            Debug.LogWarning(
+                "MainMenu: AudioManager bulunamadı. Ses: " + clipName
+            );
+
+            return;
+        }
+
+        AudioManager.Instance.PlaySFX(clipName, volume);
+    }
+
+    // ---------------------------------------------------------
+    // DURAKLATMA
+    // ---------------------------------------------------------
+
     public void Pause()
     {
-        if (pausePanel != null)
-        {
-            pausePanel.SetActive(true);
-            Time.timeScale = 0f;
-            isPaused = true;
-        }
+        if (pausePanel == null)
+            return;
+
+        if (pausePanel.activeSelf && Time.timeScale <= 0f)
+            return;
+
+        pausePanel.SetActive(true);
+        Time.timeScale = 0f;
+
+        SesCal("duraklat");
     }
 
-    // Ayarlar Panelini Kapatıp Pause Paneline Dönme Fonksiyonu
-    public void CloseOptions()
+    public void Resume()
     {
-        if (settingsPanel != null) settingsPanel.SetActive(false);
+        if (settingsManager != null && settingsManager.IsSettingsOpen)
+            settingsManager.CloseSettings();
 
         if (pausePanel != null)
-        {
-            pausePanel.SetActive(true);
-        }
+            pausePanel.SetActive(false);
+
+        Time.timeScale = 1f;
+
+        SesCal("devam_et");
     }
 
-    // Oyun İçi: Duraklatma Menüsünden Ana Menüye Dönüş Butonu
+    // ---------------------------------------------------------
+    // ANA MENÜYE DÖNÜŞ
+    // ---------------------------------------------------------
+
     public void GoToMainMenu()
     {
-        Time.timeScale = 1f; // Zaman akışını normale döndür
-        SceneManager.LoadScene(0); // Build Settings'teki 0 numaralı (Ana Menü) sahneye gider
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(0);
     }
 }

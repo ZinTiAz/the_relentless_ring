@@ -82,10 +82,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.73539305, g: 1, b: 0.058490515, a: 1}
+  m_Color: {r: 0, g: 0.72097486, b: 0.85660374, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -144,7 +144,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::XpKristali
   xpDegeri: 24
   cekimMesafesi: 3
-  cekimHizi: 10
+  baslangicCekimHizi: 4.5
+  maksimumCekimHizi: 16
+  cekimIvmesi: 24
+  yerSuzulmesiAktif: 1
+  suzulmeGenlik: 0.06
+  suzulmeHizi: 3.2
+  cekilirkenKuyrukEkle: 1
+  kuyrukSuresi: 0.11
+  kuyrukKalinligi: 0.08
+  yuksekXpTonlamasi: 1
+  yuksekXpEsigi: 45
+  yuksekXpRengi: {r: 0.35, g: 1, b: 0.78, a: 1}
 --- !u!61 &-3224626287790357235
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -1,0 +1,865 @@
+fileFormatVersion: 2
+guid: 427b754b79af0e5468cfc00817bf8573
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6167843594952378097
+    second: TankEnemy-ground_slam_0
+  - first:
+      213: -2504270812036926382
+    second: TankEnemy-ground_slam_1
+  - first:
+      213: 603441522280342981
+    second: TankEnemy-ground_slam_2
+  - first:
+      213: 8121365994707957795
+    second: TankEnemy-ground_slam_3
+  - first:
+      213: -6440069077986842240
+    second: TankEnemy-ground_slam_4
+  - first:
+      213: -9165358092050394081
+    second: TankEnemy-ground_slam_5
+  - first:
+      213: 6871426352360348711
+    second: TankEnemy-ground_slam_6
+  - first:
+      213: -5476028546207262792
+    second: TankEnemy-ground_slam_7
+  - first:
+      213: -8333180136309386524
+    second: TankEnemy-ground_slam_8
+  - first:
+      213: -8729767412646054380
+    second: TankEnemy-ground_slam_9
+  - first:
+      213: -176969803038959731
+    second: TankEnemy-ground_slam_10
+  - first:
+      213: 7119283780487236445
+    second: TankEnemy-ground_slam_11
+  - first:
+      213: -8959778865629966627
+    second: TankEnemy-ground_slam_12
+  - first:
+      213: -6548344514695623362
+    second: TankEnemy-ground_slam_13
+  - first:
+      213: -857063354841000484
+    second: TankEnemy-ground_slam_14
+  - first:
+      213: -5993751459728283862
+    second: TankEnemy-ground_slam_15
+  - first:
+      213: -1436593853153506926
+    second: TankEnemy-ground_slam_16
+  - first:
+      213: 1557759443614211016
+    second: TankEnemy-ground_slam_17
+  - first:
+      213: -7516161403628943944
+    second: TankEnemy-ground_slam_18
+  - first:
+      213: 6367101358792962618
+    second: TankEnemy-ground_slam_19
+  - first:
+      213: 2842436128196290604
+    second: TankEnemy-ground_slam_20
+  - first:
+      213: -1719779037966088923
+    second: TankEnemy-ground_slam_21
+  - first:
+      213: 5132216219896342053
+    second: TankEnemy-ground_slam_22
+  - first:
+      213: 7091384267718924237
+    second: TankEnemy-ground_slam_23
+  - first:
+      213: -3959799257099444108
+    second: TankEnemy-ground_slam_24
+  - first:
+      213: -336496180725309241
+    second: TankEnemy-ground_slam_25
+  - first:
+      213: 2515434417090988090
+    second: TankEnemy-ground_slam_26
+  - first:
+      213: -4183400303188287313
+    second: TankEnemy-ground_slam_27
+  - first:
+      213: 5878547176624132828
+    second: TankEnemy-ground_slam_28
+  - first:
+      213: -8385115574167590240
+    second: TankEnemy-ground_slam_29
+  - first:
+      213: -2957075302132606494
+    second: TankEnemy-ground_slam_30
+  - first:
+      213: -7204261644884581094
+    second: TankEnemy-ground_slam_31
+  - first:
+      213: -4025219523153899330
+    second: TankEnemy-ground_slam_32
+  - first:
+      213: 8553565825412309089
+    second: TankEnemy-ground_slam_33
+  - first:
+      213: -2990530371660879531
+    second: TankEnemy-ground_slam_34
+  - first:
+      213: 5949298162490282249
+    second: TankEnemy-ground_slam_35
+  - first:
+      213: -227894216483143714
+    second: TankEnemy-ground_slam_36
+  - first:
+      213: 2746893623911622170
+    second: TankEnemy-ground_slam_37
+  - first:
+      213: 5416564091852469969
+    second: TankEnemy-ground_slam_38
+  - first:
+      213: 1795374225898359093
+    second: TankEnemy-ground_slam_39
+  - first:
+      213: 8050333158299284320
+    second: TankEnemy-ground_slam_40
+  - first:
+      213: 5457913914219446209
+    second: TankEnemy-ground_slam_41
+  - first:
+      213: 6398202271944355982
+    second: TankEnemy-ground_slam_42
+  - first:
+      213: -8333168216151200439
+    second: TankEnemy-ground_slam_43
+  - first:
+      213: 6827009960841619893
+    second: TankEnemy-ground_slam_44
+  - first:
+      213: 7153512422376199225
+    second: TankEnemy-ground_slam_45
+  - first:
+      213: -7262654651824863244
+    second: TankEnemy-ground_slam_46
+  - first:
+      213: -7813214953790530961
+    second: TankEnemy-ground_slam_47
+  - first:
+      213: 7185608349454619903
+    second: TankEnemy-ground_slam_48
+  - first:
+      213: 4128638973889025434
+    second: TankEnemy-ground_slam_49
+  - first:
+      213: 8103203501166485251
+    second: TankEnemy-ground_slam_50
+  - first:
+      213: 2775938072250691876
+    second: TankEnemy-ground_slam_51
+  - first:
+      213: 10551113485788882
+    second: TankEnemy-ground_slam_52
+  - first:
+      213: 6396412973756490349
+    second: TankEnemy-ground_slam_53
+  - first:
+      213: -4682200190938439269
+    second: TankEnemy-ground_slam_54
+  - first:
+      213: 5828210528867679912
+    second: TankEnemy-ground_slam_55
+  - first:
+      213: 5244810676674759346
+    second: TankEnemy-ground_slam_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09f1b4ddea676aa0800000000000000
+      internalID: -6167843594952378097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254f823f6fa0f3dd0800000000000000
+      internalID: -2504270812036926382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5ad3a0edadf5800800000000000000
+      internalID: 603441522280342981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3283185e753e4b070800000000000000
+      internalID: 8121365994707957795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089ed956b4740a6a0800000000000000
+      internalID: -6440069077986842240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14951c106b1ec080800000000000000
+      internalID: -9165358092050394081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c52b07cd53c5f50800000000000000
+      internalID: 6871426352360348711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7da6bec0d3104b0800000000000000
+      internalID: -5476028546207262792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_8
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e210fd21d89a5c80800000000000000
+      internalID: -8333180136309386524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_9
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416737d5ac2a9d680800000000000000
+      internalID: -8729767412646054380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8754e9d6e64b8df0800000000000000
+      internalID: -176969803038959731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b4427f0e6ccc260800000000000000
+      internalID: 7119283780487236445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddec218b79878a380800000000000000
+      internalID: -8959778865629966627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d80b6cb5b9f15a0800000000000000
+      internalID: -6548344514695623362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd592b07b691b14f0800000000000000
+      internalID: -857063354841000484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27aaeabdcae1dca0800000000000000
+      internalID: -5993751459728283862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29986408081301ce0800000000000000
+      internalID: -1436593853153506926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb922ae5f54e9510800000000000000
+      internalID: 1557759443614211016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b50236960b31b790800000000000000
+      internalID: -7516161403628943944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32f2c393fc7c5850800000000000000
+      internalID: 6367101358792962618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2860e5499c527720800000000000000
+      internalID: 2842436128196290604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5254ed5a31e1228e0800000000000000
+      internalID: -1719779037966088923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5266b69d57b493740800000000000000
+      internalID: 5132216219896342053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc71e237b68a96260800000000000000
+      internalID: 7091384267718924237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TankEnemy-ground_slam_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4706bba3e87fb09c0800000000000000
+      internalID: -3959799257099444108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 468340677720c9a438b6fe25f56ae6c8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      TankEnemy-ground_slam_0: -6167843594952378097
+      TankEnemy-ground_slam_1: -2504270812036926382
+      TankEnemy-ground_slam_10: -176969803038959731
+      TankEnemy-ground_slam_11: 7119283780487236445
+      TankEnemy-ground_slam_12: -8959778865629966627
+      TankEnemy-ground_slam_13: -6548344514695623362
+      TankEnemy-ground_slam_14: -857063354841000484
+      TankEnemy-ground_slam_15: -5993751459728283862
+      TankEnemy-ground_slam_16: -1436593853153506926
+      TankEnemy-ground_slam_17: 1557759443614211016
+      TankEnemy-ground_slam_18: -7516161403628943944
+      TankEnemy-ground_slam_19: 6367101358792962618
+      TankEnemy-ground_slam_2: 603441522280342981
+      TankEnemy-ground_slam_20: 2842436128196290604
+      TankEnemy-ground_slam_21: -1719779037966088923
+      TankEnemy-ground_slam_22: 5132216219896342053
+      TankEnemy-ground_slam_23: 7091384267718924237
+      TankEnemy-ground_slam_24: -3959799257099444108
+      TankEnemy-ground_slam_3: 8121365994707957795
+      TankEnemy-ground_slam_4: -6440069077986842240
+      TankEnemy-ground_slam_5: -9165358092050394081
+      TankEnemy-ground_slam_6: 6871426352360348711
+      TankEnemy-ground_slam_7: -5476028546207262792
+      TankEnemy-ground_slam_8: -8333180136309386524
+      TankEnemy-ground_slam_9: -8729767412646054380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

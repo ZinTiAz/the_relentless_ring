@@ -1,89 +1,169 @@
-using UnityEngine;
+
 using System.Collections.Generic;
+using UnityEngine;
 
 public class DontDieForMeSpawner : MonoBehaviour
 {
     public GameObject soulPrefab;
-    public float cagirmaAraligi = 7f;
-    public float hasar = 16f;
-    public float patlamaHasari = 25f;
+    public float temelCagirmaAraligi = 7.0f;
+    public float minCagirmaAraligi = 2.5f;
+    public float temelHasar = 16f;
+    public float temelPatlamaHasari = 25f;
     public float omur = 5.5f;
+    public int guncelSeviye = 1;
 
-    private float sayac = 0f;
+    private PlayerMovement playerMovement;
+    private float sayac = 0.6f;
+
+    void Start()
+    {
+        playerMovement =
+            GetComponentInParent<PlayerMovement>() ??
+            GetComponent<PlayerMovement>();
+    }
 
     void Update()
     {
+        if (Time.timeScale == 0f || soulPrefab == null)
+            return;
+
         sayac -= Time.deltaTime;
+
         if (sayac <= 0f)
         {
-            RuhCagir();
-            sayac = cagirmaAraligi;
+            int klonSayisi = guncelSeviye >= 3 ? 2 : 1;
+
+            RuhCagir(klonSayisi);
+
+            sayac = playerMovement != null
+                ? playerMovement.HesaplaBeklemeSuresi(
+                    temelCagirmaAraligi,
+                    minCagirmaAraligi
+                )
+                : Mathf.Max(minCagirmaAraligi, temelCagirmaAraligi);
         }
     }
 
-    void RuhCagir()
+    void RuhCagir(int adet)
     {
-        if (soulPrefab == null) return;
+        if (adet <= 0 || soulPrefab == null)
+            return;
 
         GameObject[] enemies = GameObject.FindGameObjectsWithTag("Enemy");
-        List<Transform> canliDusmanlar = new List<Transform>();
 
-        foreach (GameObject e in enemies)
+        if (enemies == null || enemies.Length == 0)
+            return;
+
+        List<Transform> yakinDusmanlar = new List<Transform>();
+
+        Vector2 origin = transform.position;
+
+        for (int i = 0; i < enemies.Length; i++)
         {
-            if (e != null && e.activeInHierarchy)
+            GameObject e = enemies[i];
+
+            if (e == null || !e.activeInHierarchy)
+                continue;
+
+            Collider2D col =
+                e.GetComponentInChildren<Collider2D>() ??
+                e.GetComponent<Collider2D>();
+
+            if (col == null || !col.enabled)
+                continue;
+
+            float mesafe = Vector2.Distance(origin, e.transform.position);
+
+            if (mesafe <= 11f)
+                yakinDusmanlar.Add(e.transform);
+        }
+
+        if (yakinDusmanlar.Count == 0)
+            return;
+
+        yakinDusmanlar.Sort(
+            (a, b) =>
+                DusmanOnceligi(b.gameObject).CompareTo(
+                    DusmanOnceligi(a.gameObject)
+                )
+        );
+
+        for (int i = 0; i < adet; i++)
+        {
+            Transform secilenDusman =
+                yakinDusmanlar[i % yakinDusmanlar.Count];
+
+            if (secilenDusman == null ||
+                !secilenDusman.gameObject.activeInHierarchy)
             {
-                Collider2D col = e.GetComponent<Collider2D>();
-                if (col != null && col.enabled)
-                {
-                    canliDusmanlar.Add(e.transform);
-                }
+                continue;
             }
-        }
 
-        if (canliDusmanlar.Count == 0) return;
+            Vector3 kayma = i > 0
+                ? new Vector3(0.4f, -0.3f, 0f)
+                : Vector3.zero;
 
-        Transform secilenDusman = canliDusmanlar[Random.Range(0, canliDusmanlar.Count)];
+            GameObject ruh = Instantiate(
+                soulPrefab,
+                secilenDusman.position + kayma,
+                Quaternion.identity
+            );
 
-        GameObject ruh = Instantiate(soulPrefab, secilenDusman.position, Quaternion.identity);
-        DontDieForMe soulScript = ruh.GetComponent<DontDieForMe>();
+            DontDieForMe soulScript = ruh.GetComponent<DontDieForMe>();
 
-        SpriteRenderer dusmanSr = secilenDusman.GetComponent<SpriteRenderer>();
-        SpriteRenderer ruhSr = ruh.GetComponent<SpriteRenderer>();
-        if (dusmanSr != null && ruhSr != null)
-        {
-            ruhSr.sprite = dusmanSr.sprite;
-        }
+            if (soulScript == null)
+                continue;
 
-        if (soulScript != null)
-        {
-            soulScript.hasar = hasar;
-            soulScript.patlamaHasari = patlamaHasari;
+            soulScript.seviye = guncelSeviye;
+            soulScript.temelHasar = temelHasar;
+            soulScript.temelPatlamaHasari = temelPatlamaHasari;
             soulScript.omur = omur;
+
+            soulScript.DusmaniKopyala(secilenDusman.gameObject);
         }
+    }
+
+    int DusmanOnceligi(GameObject dusman)
+    {
+        if (dusman == null)
+            return 0;
+
+        if (dusman.GetComponent<TankEnemyAI>() != null)
+            return 4;
+
+        if (dusman.GetComponent<OkcuAI>() != null)
+            return 3;
+
+        if (dusman.GetComponent<DashEnemyAI>() != null)
+            return 2;
+
+        return 1;
     }
 
     public void SeviyeGuncelle(int seviye)
     {
-        if (seviye == 1)
+        guncelSeviye = Mathf.Max(1, seviye);
+
+        if (guncelSeviye == 1)
         {
-            cagirmaAraligi = 7f;
-            hasar = 16f;
-            patlamaHasari = 25f;
+            temelCagirmaAraligi = 7.0f;
+            temelHasar = 16f;
+            temelPatlamaHasari = 25f;
             omur = 5.5f;
         }
-        else if (seviye == 2)
+        else if (guncelSeviye == 2)
         {
-            cagirmaAraligi = 5.5f;
-            hasar = 24f;
-            patlamaHasari = 40f;
-            omur = 6.5f;
+            temelCagirmaAraligi = 6.0f;
+            temelHasar = 24f;
+            temelPatlamaHasari = 40f;
+            omur = 6.0f;
         }
-        else if (seviye == 3)
+        else
         {
-            cagirmaAraligi = 4.2f;
-            hasar = 35f;
-            patlamaHasari = 60f;
-            omur = 7.5f;
+            temelCagirmaAraligi = 6.5f;
+            temelHasar = 34f;
+            temelPatlamaHasari = 58f;
+            omur = 6.2f;
         }
     }
 }

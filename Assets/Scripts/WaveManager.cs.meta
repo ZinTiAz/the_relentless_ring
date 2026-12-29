@@ -1,2 +1,22 @@
 fileFormatVersion: 2
 guid: 6524d558b8ee10748ab24dd3fbea3977
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - miniBossPrefab: {instanceID: 0}
+  - finalBossPrefab: {instanceID: 0}
+  - bossBarPanel: {instanceID: 0}
+  - bossHealthFill: {instanceID: 0}
+  - bossNameText: {instanceID: 0}
+  - player: {instanceID: 0}
+  - waveText: {instanceID: 0}
+  - enemyCountText: {instanceID: 0}
+  - waveNoticeText: {instanceID: 0}
+  - shopPanel: {instanceID: 0}
+  - victoryPanel: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

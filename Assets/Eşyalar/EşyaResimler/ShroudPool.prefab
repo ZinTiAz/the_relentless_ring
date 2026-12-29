@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7295128034612977137, guid: 52b125c036e402142855fdc44a774f21, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -107,9 +107,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShroudPool
   omurSuresi: 4
   hasarAraligi: 0.5
-  tikBasiHasar: 8
-  yaricap: 2.5
-  yavaslatmaOrani: 0.5
+  tikBasiHasar: 5
+  yaricap: 2.9
+  merkezeCekimGucu: 1.1
+  yavaslatmaOrani: 0.398
 --- !u!95 &6002586951666480609
 Animator:
   serializedVersion: 7

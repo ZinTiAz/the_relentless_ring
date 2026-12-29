@@ -1,59 +1,120 @@
+
 using UnityEngine;
-using System.Collections;
 
 public class HystericCleaveSpawner : MonoBehaviour
 {
+    [Header("Portal Yetenek Ayarlarý")]
     public GameObject cleavePrefab;
-    public float beklemeSuresi = 3.0f;
-    public float vurusHasari = 16f;
-    public int kesikSayisi = 4;
-    public float kesikAraligi = 0.1f;
+    public float temelBeklemeSuresi = 5.5f;
+    public float minBeklemeSuresi = 2.0f;
+    public float vurusHasari = 24f;
+    public float portalOmru = 2.6f;
+    public int aktifSeviye = 1;
 
     private float sayac = 0.5f;
+    private SpriteRenderer oyuncuSr;
+    private PlayerMovement playerMovement;
+
+    void Awake()
+    {
+        oyuncuSr =
+            GetComponentInChildren<SpriteRenderer>() ??
+            GetComponent<SpriteRenderer>();
+
+        playerMovement =
+            GetComponentInParent<PlayerMovement>() ??
+            GetComponent<PlayerMovement>();
+    }
 
     void Update()
     {
-        if (Time.timeScale == 0f) return;
-        if (cleavePrefab == null) return;
+        if (Time.timeScale == 0f || cleavePrefab == null)
+            return;
 
         sayac -= Time.deltaTime;
+
         if (sayac <= 0f)
         {
-            StartCoroutine(SeriKesikRutini());
-            sayac = beklemeSuresi;
+            PortallariAc();
+
+            sayac = playerMovement != null
+                ? playerMovement.HesaplaBeklemeSuresi(
+                    temelBeklemeSuresi,
+                    minBeklemeSuresi)
+                : Mathf.Max(minBeklemeSuresi, temelBeklemeSuresi);
         }
     }
 
-    IEnumerator SeriKesikRutini()
+    void PortallariAc()
     {
-        for (int i = 0; i < kesikSayisi; i++)
-        {
-            Vur();
-            yield return new WaitForSeconds(kesikAraligi);
-        }
+        float bakisYonu =
+            oyuncuSr != null && oyuncuSr.flipX ? -1f : 1f;
+
+        TekPortalOlustur(bakisYonu, false);
+
+        if (aktifSeviye >= 3)
+            TekPortalOlustur(-bakisYonu, true);
     }
 
-    void Vur()
+    void TekPortalOlustur(float yon, bool tersYonMu)
     {
-        if (Camera.main == null) return;
+        Vector3 spawnPos = transform.position +
+            new Vector3(yon * 1.55f, -0.15f, 0f);
 
-        Vector3 mouseDunyaPozisyonu = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        float bakisYonu = (mouseDunyaPozisyonu.x >= transform.position.x) ? 1f : -1f;
+        GameObject cleave = Instantiate(
+            cleavePrefab,
+            spawnPos,
+            Quaternion.identity);
 
-        Vector3 spawnPos = transform.position + new Vector3(bakisYonu * 1.8f, Random.Range(-0.2f, 0.2f), 0f);
+        if (aktifSeviye >= 2)
+            cleave.transform.localScale *= 1.15f;
 
-        GameObject cleave = Instantiate(cleavePrefab, spawnPos, Quaternion.identity);
-        HystericCleave hc = cleave.GetComponent<HystericCleave>();
-        if (hc != null)
+        HystericCleave hc =
+            cleave.GetComponent<HystericCleave>();
+
+        if (hc == null)
         {
-            hc.Baslat(vurusHasari, new Vector2(bakisYonu, 0f));
+            Destroy(cleave);
+            return;
         }
+
+        hc.toplamOmur = portalOmru;
+
+        if (aktifSeviye >= 2)
+        {
+            hc.vurmaMenzili *= 1.15f;
+            hc.alanYuksekligi *= 1.12f;
+        }
+
+        hc.Kurulum(
+            transform,
+            yon,
+            vurusHasari,
+            tersYonMu,
+            playerMovement);
     }
 
     public void SeviyeGuncelle(int seviye)
     {
-        if (seviye == 1) { vurusHasari = 16f; kesikSayisi = 4; beklemeSuresi = 3.0f; }
-        else if (seviye == 2) { vurusHasari = 24f; kesikSayisi = 5; beklemeSuresi = 2.4f; }
-        else if (seviye == 3) { vurusHasari = 34f; kesikSayisi = 7; beklemeSuresi = 1.8f; }
+        aktifSeviye = Mathf.Max(1, seviye);
+
+        if (aktifSeviye == 1)
+        {
+            vurusHasari = 24f;
+            portalOmru = 2.6f;
+            temelBeklemeSuresi = 5.5f;
+        }
+        else if (aktifSeviye == 2)
+        {
+            vurusHasari = 38f;
+            portalOmru = 2.9f;
+            temelBeklemeSuresi = 5.0f;
+        }
+        else
+        {
+            vurusHasari = 54f;
+            portalOmru = 3.2f;
+            temelBeklemeSuresi = 4.8f;
+        }
     }
 }

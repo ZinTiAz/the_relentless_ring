@@ -1,75 +1,158 @@
+
 using UnityEngine;
 
 public class BleedingStepsSpawner : MonoBehaviour
 {
+    [Header("Prefab & Aralýk Ayarlarý")]
     public GameObject stepPrefab;
-    public float adimAraligi = 0.28f;      // Kaç saniyede bir iz býrakýlacak
-    public float adimHasari = 8f;
+    public float adimMesafeAraligi = 1.6f;
+    public float temelAdimHasari = 10f;
+    public float yanmaSuresi = 2.6f;
+    public float izBoyutCarpani = 1.0f;
+    public float tabanOfsetY = -0.85f;
 
-    private float sayac = 0f;
+    private Vector3 sonIzPozisyonu;
+
     private Rigidbody2D rb;
+    private PlayerMovement playerMovement;
 
-    void Start()
+    private Vector2 sonHareketYonu = Vector2.right;
+
+    private bool sagAdimMi = true;
+
+    private void Start()
     {
-        rb = GetComponent<Rigidbody2D>();
+        rb = GetComponentInParent<Rigidbody2D>();
+
+        if (rb == null)
+            rb = GetComponent<Rigidbody2D>();
+
+        playerMovement =
+            GetComponentInParent<PlayerMovement>();
+
+        if (playerMovement == null)
+            playerMovement = GetComponent<PlayerMovement>();
+
+        sonIzPozisyonu = transform.position;
     }
 
-    void Update()
+    private void Update()
     {
-        if (Time.timeScale == 0f) return;
-        if (stepPrefab == null) return;
+        if (Time.timeScale == 0f ||
+            stepPrefab == null)
+        {
+            return;
+        }
 
-        // Karakterin hareket edip etmediðini kontrol et
-        bool hareketEdiyor = false;
+        Vector2 hareketVektoru = Vector2.zero;
+
         if (rb != null)
         {
 #if UNITY_6000_0_OR_NEWER
-            hareketEdiyor = rb.linearVelocity.sqrMagnitude > 0.05f;
+            hareketVektoru = rb.linearVelocity;
 #else
-            hareketEdiyor = rb.velocity.sqrMagnitude > 0.05f;
+            hareketVektoru = rb.velocity;
 #endif
         }
-        else
+
+        if (hareketVektoru.sqrMagnitude < 0.01f)
         {
-            // Rigidbody yoksa klavye tuþlarýndan kontrol et
             float h = Input.GetAxisRaw("Horizontal");
             float v = Input.GetAxisRaw("Vertical");
-            hareketEdiyor = (h != 0 || v != 0);
+
+            hareketVektoru = new Vector2(h, v).normalized;
         }
 
-        if (hareketEdiyor)
+        if (hareketVektoru.sqrMagnitude <= 0.05f)
+            return;
+
+        sonHareketYonu = hareketVektoru.normalized;
+
+        float katEdilenMesafe = Vector3.Distance(
+            transform.position,
+            sonIzPozisyonu
+        );
+
+        if (katEdilenMesafe >= Mathf.Max(0.1f, adimMesafeAraligi))
         {
-            sayac -= Time.deltaTime;
-            if (sayac <= 0f)
-            {
-                IzBirak();
-                sayac = adimAraligi;
-            }
-        }
-        else
-        {
-            // Dururken sayaç sýfýrlanmasýn, yürümeye baþladýðý an ilk iz çýksýn
-            sayac = 0.05f;
+            IzBirak(sonHareketYonu);
+
+            sonIzPozisyonu = transform.position;
         }
     }
 
-    void IzBirak()
+    private void IzBirak(Vector2 yon)
     {
-        // Karakterin ayak ucunun biraz altýna denk gelsin
-        Vector3 ayakPozisyonu = transform.position + new Vector3(Random.Range(-0.1f, 0.1f), -0.5f, 0f);
+        if (stepPrefab == null)
+            return;
 
-        GameObject iz = Instantiate(stepPrefab, ayakPozisyonu, Quaternion.identity);
-        BleedingStep bs = iz.GetComponent<BleedingStep>();
+        Vector2 dikYon = Vector2.Perpendicular(yon);
+
+        float adimKaymasi = sagAdimMi
+            ? 0.14f
+            : -0.14f;
+
+        sagAdimMi = !sagAdimMi;
+
+        Vector3 ayakPozisyonu =
+            transform.position +
+            new Vector3(0f, tabanOfsetY, 0f) +
+            (Vector3)(dikYon * adimKaymasi);
+
+        GameObject iz = Instantiate(
+            stepPrefab,
+            ayakPozisyonu,
+            Quaternion.identity
+        );
+
+        float aktifHasar = playerMovement != null
+            ? playerMovement.HesaplaHasar(temelAdimHasari)
+            : temelAdimHasari;
+
+        BleedingStep bs =
+            iz.GetComponent<BleedingStep>();
+
         if (bs != null)
         {
-            bs.Baslat(adimHasari);
+            bs.Baslat(
+                aktifHasar,
+                yon,
+                yanmaSuresi,
+                izBoyutCarpani
+            );
+        }
+        else
+        {
+            Debug.LogWarning(
+                "BleedingStepsSpawner: Step Prefab üzerinde BleedingStep bulunamadý."
+            );
+
+            Destroy(iz);
         }
     }
 
     public void SeviyeGuncelle(int seviye)
     {
-        if (seviye == 1) { adimHasari = 8f; adimAraligi = 0.28f; }
-        else if (seviye == 2) { adimHasari = 13f; adimAraligi = 0.22f; }
-        else if (seviye == 3) { adimHasari = 20f; adimAraligi = 0.16f; }
+        if (seviye <= 1)
+        {
+            temelAdimHasari = 10f;
+            adimMesafeAraligi = 1.6f;
+            yanmaSuresi = 2.6f;
+            izBoyutCarpani = 1.0f;
+        }
+        else if (seviye == 2)
+        {
+            temelAdimHasari = 16f;
+            adimMesafeAraligi = 1.45f;
+            yanmaSuresi = 3.0f;
+            izBoyutCarpani = 1.12f;
+        }
+        else
+        {
+            temelAdimHasari = 23f;
+            adimMesafeAraligi = 1.3f;
+            yanmaSuresi = 3.4f;
+            izBoyutCarpani = 1.2f;
+        }
     }
 }
